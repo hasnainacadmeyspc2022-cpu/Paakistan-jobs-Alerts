@@ -1,6 +1,6 @@
 # Pakistan Jobs Alert — GitHub Pages Website
 
-Live site: https://hasnainacadmeyspc2022-cpu.github.io/pakistan-jobs-alert/
+Live site: https://hasnainacadmeyspc2022-cpu.github.io/Paakistan-jobs-Alerts/
 
 Static mirror of the Blogger blog **Pakistan Jobs Alert**
 (https://pakistanjobsalert7.blogspot.com/) — latest verified government
