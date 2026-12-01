@@ -1,0 +1,44 @@
+# Pakistan Jobs Alert — GitHub Pages Website
+
+Live site: https://hasnainacadmeyspc2022-cpu.github.io/pakistan-jobs-alert/
+
+Static mirror of the Blogger blog **Pakistan Jobs Alert**
+(https://pakistanjobsalert7.blogspot.com/) — latest verified government
+jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
+
+## What is on the site
+
+- 9 verified, in-date job posts (checked against the live blog on 2026-12-01),
+  each with title, department, total posts, testing service, last date and a
+  link to the full post on the blog.
+- Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
+  The FPSC filter shows "no jobs yet" — there is currently no FPSC post.
+- "Days left" badge on every card, computed from the last date.
+- About and Contact sections, linking back to the blog.
+
+## Files
+
+- `index.html` — page structure (header, search/filters, job list, About/Contact)
+- `style.css` — green Pakistani jobs styling, mobile-friendly
+- `script.js` — job data + search/filter rendering
+
+## How daily updates are added
+
+1. Publish the new job on the Blogger blog first (official source only,
+   deadline after today).
+2. Add one entry to the `JOBS` array at the top of `script.js`
+   (title, org, posts, service, location, deadline as `YYYY-MM-DD`,
+   and the blog post URL). Keep the array sorted by deadline.
+3. Remove entries whose last date has passed.
+4. Commit and push — GitHub Pages updates automatically within a minute or two.
+
+## Ads
+
+No ad code is on the site yet. There are three clearly-marked empty ad slots
+in `index.html` (`<!-- AD SLOT: ... -->` comments: top banner, in-feed
+banner, footer banner). When an ad network is chosen, paste its code there.
+
+## Deployment
+
+GitHub Pages, served from the `main` branch of this repo
+(Settings → Pages → Deploy from a branch → `main` / `/ (root)`).
