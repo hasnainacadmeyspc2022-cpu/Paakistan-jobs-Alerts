@@ -122,7 +122,7 @@ function render() {
       <p><strong>${j.org}</strong> – ${j.location}</p>
       <div class="meta">
         <span class="badge">${j.service}</span>
-        <span class="badge">${j.posts} Posts</span>
+        <span class="badge">${typeof j.posts === "number" ? j.posts + " Posts" : j.posts}</span>
         <span class="badge deadline">Last Date: ${fmtDate(j.deadline)}</span>
         ${badge}
       </div>
