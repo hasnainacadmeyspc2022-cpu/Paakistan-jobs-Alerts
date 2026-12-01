@@ -1,6 +1,6 @@
 # Pakistan Jobs Alert — GitHub Pages Website
 
-Live site: https://hasnainacadmeyspc2022-cpu.github.io/Paakistan-jobs-Alerts/
+Live site: https://hasnainacadmeyspc2022-cpu.github.io/pakistan-jobs-alert/
 
 Static mirror of the Blogger blog **Pakistan Jobs Alert**
 (https://pakistanjobsalert7.blogspot.com/) — latest verified government
@@ -8,11 +8,13 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
 
 ## What is on the site
 
-- 9 verified, in-date job posts (checked against the live blog on 2026-12-01),
+- 13 verified, in-date job posts (checked against the live blog on 2026-12-01),
   each with title, department, total posts, testing service, last date and a
   link to the full post on the blog.
 - Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
-  The FPSC filter shows "no jobs yet" — there is currently no FPSC post.
+  The FPSC filter now shows the FPSC 230-post advertisement (deadline 14 Dec 2026).
+  Two posts (CM Punjab consultants, Daanish Schools MD) have no testing
+  service, so they appear under "All" only.
 - "Days left" badge on every card, computed from the last date.
 - About and Contact sections, linking back to the blog.
 

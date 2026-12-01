@@ -4,6 +4,15 @@
 // To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
 const JOBS = [
   {
+    title: "CM Punjab Initiative Jobs 2026 – Consultant Doctors & Specialists, 14 Specialties",
+    org: "CM Punjab Initiative – Health Department, Government of Punjab (IPL-12022)",
+    posts: "14 specialties",
+    service: "Government",
+    location: "Punjab",
+    deadline: "2026-12-02",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/cm-punjab-initiative-jobs-2026.html"
+  },
+  {
     title: "Sahiwal Institute of Cardiology Jobs 2026 – 33 Posts via NTS",
     org: "Sahiwal Institute of Cardiology, Sahiwal",
     posts: 33,
@@ -11,6 +20,15 @@ const JOBS = [
     location: "Sahiwal, Punjab",
     deadline: "2026-12-04",
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/sahiwal-institute-of-cardiology-jobs.html"
+  },
+  {
+    title: "Managing Director Daanish Schools Authority Jobs 2026 – 1 Post via National Jobs Portal",
+    org: "Daanish Schools Authority, Ministry of Federal Education",
+    posts: 1,
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-06",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/managing-director-daanish-schools.html"
   },
   {
     title: "PPSC Advertisement No. 13/2026 – 225 Posts in CTD Punjab Police & Other Departments",
@@ -67,6 +85,15 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/spsc-consolidated-advertisement-no.html"
   },
   {
+    title: "FPSC Jobs 2026 – Consolidated Advertisement No. 4A/2026 & 4B/2026, 230 Posts",
+    org: "Federal Public Service Commission (FPSC)",
+    posts: 230,
+    service: "FPSC",
+    location: "Pakistan",
+    deadline: "2026-12-14",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fpsc-jobs-2026-consolidated.html"
+  },
+  {
     title: "Open Testing Service (OTS) Jobs 2026 – Test Centre Staff Opportunities, 6 Categories",
     org: "Open Testing Service (OTS)",
     posts: "6 categories",
@@ -83,6 +110,15 @@ const JOBS = [
     location: "Sindh",
     deadline: "2026-12-15",
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/sts-sindh-agriculture-jobs-2026-field.html"
+  },
+  {
+    title: "QATPL Jobs 2026 – Management Trainee Officer (MTO), 4 Posts via NTS",
+    org: "Quaid-e-Azam Thermal Power (Pvt) Ltd (QATPL)",
+    posts: 4,
+    service: "NTS",
+    location: "Punjab",
+    deadline: "2026-12-18",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/qatpl-jobs-2026-management-trainee.html"
   }
 ];
 
@@ -122,7 +158,7 @@ function render() {
       <p><strong>${j.org}</strong> – ${j.location}</p>
       <div class="meta">
         <span class="badge">${j.service}</span>
-        <span class="badge">${typeof j.posts === "number" ? j.posts + " Posts" : j.posts}</span>
+        <span class="badge">${j.posts} Posts</span>
         <span class="badge deadline">Last Date: ${fmtDate(j.deadline)}</span>
         ${badge}
       </div>
