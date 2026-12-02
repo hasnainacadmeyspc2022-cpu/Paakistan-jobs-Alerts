@@ -1,1 +1,51 @@
-IyBQYWtpc3RhbiBKb2JzIEFsZXJ0IOKAlCBHaXRIdWIgUGFnZXMgV2Vic2l0ZQoKTGl2ZSBzaXRlOiBodHRwczovL2hhc25haW5hY2FkbWV5c3BjMjAyMi1jcHUuZ2l0aHViLmlvL3Bha2lzdGFuLWpvYnMtYWxlcnQvCgpTdGF0aWMgbWlycm9yIG9mIHRoZSBCbG9nZ2VyIGJsb2cgKipQYWtpc3RhbiBKb2JzIEFsZXJ0KioKKGh0dHBzOi8vcGFraXN0YW5qb2JzYWxlcnQ3LmJsb2dzcG90LmNvbS8pIOKAlCBsYXRlc3QgdmVyaWZpZWQgZ292ZXJubWVudApqb2JzIGluIFBha2lzdGFuIHZpYSBOVFMsIE9UUywgUFBTQywgU1BTQywgU1RTIGFuZCBGUFNDLgoKIyMgV2hhdCBpcyBvbiB0aGUgc2l0ZQoKLSAyMSB2ZXJpZmllZCwgaW4tZGF0ZSBqb2IgcG9zdHMgKGNoZWNrZWQgYWdhaW5zdCBvZmZpY2lhbCBzb3VyY2VzIG9uIDIwMjYtMTItMDI7CiAgMyw1NDMgcG9zdHMgaW4gdG90YWwsIHBsdXMgMyBlbnRyaWVzIGxpc3RlZCBieSBjYXRlZ29yeS9zcGVjaWFsdHkpLAogIGVhY2ggd2l0aCB0aXRsZSwgZGVwYXJ0bWVudCwgdG90YWwgcG9zdHMsIHRlc3Rpbmcgc2VydmljZSwgbGFzdCBkYXRlIGFuZCBhCiAgbGluayB0byB0aGUgZnVsbCBwb3N0IG9uIHRoZSBibG9nIG9yIHRoZSBvZmZpY2lhbCBhcHBseSBwb3J0YWwuCi0gTmV3IG9uIDIwMjYtMTItMDI6IEFTRiAoMSwwMzYgcG9zdHMpLCBQU0NBIFBvbGljZSBDb21tdW5pY2F0aW9uIE9mZmljZXIgKDI5NCksCiAgSGVhbHRoIFB1bmphYiBDYXJkaWFjIFN1cmdlcnkgVW5pdHMgKDM0NSksIFBha2lzdGFuIFJhaWx3YXlzICgyMjcpLAogIFBJTVMgSXNsYW1hYmFkICgxODMpLCBQU0NBIGNvbnRyYWN0IHBvc3RzICg3NyBzZWF0cyksIE5BRFJBICgxMyB2YWNhbmNpZXMpLAogIEhlYWx0aCBQdW5qYWIgQkVSQyB2aWEgTlRTICgyMykuCi0gU2VhcmNoIGJveCBhbmQgY2F0ZWdvcnkgZmlsdGVycyAoQWxsIC8gTlRTIC8gT1RTIC8gUFBTQyAvIFNQU0MgLyBTVFMgLyBGUFNDKS4KICBUaGUgRlBTQyBmaWx0ZXIgbm93IHNob3dzIHRoZSBGUFNDIDIzMC1wb3N0IGFkdmVydGlzZW1lbnQgKGRlYWRsaW5lIDE0IERlYyAyMDI2KS4KICBUd28gcG9zdHMgKENNIFB1bmphYiBjb25zdWx0YW50cywgRGFhbmlzaCBTY2hvb2xzIE1EKSBoYXZlIG5vIHRlc3RpbmcKICBzZXJ2aWNlLCBzbyB0aGV5IGFwcGVhciB1bmRlciAiQWxsIiBvbmx5LgotICJEYXlzIGxlZnQiIGJhZGdlIG9uIGV2ZXJ5IGNhcmQsIGNvbXB1dGVkIGZyb20gdGhlIGxhc3QgZGF0ZS4KLSBBYm91dCBhbmQgQ29udGFjdCBzZWN0aW9ucywgbGlua2luZyBiYWNrIHRvIHRoZSBibG9nLgoKIyMgRmlsZXMKCi0gYGluZGV4Lmh0bWxgIOKAlCBwYWdlIHN0cnVjdHVyZSAoaGVhZGVyLCBzZWFyY2gvZmlsdGVycywgam9iIGxpc3QsIEFib3V0L0NvbnRhY3QpCi0gYHN0eWxlLmNzc2Ag4oCUIGdyZWVuIFBha2lzdGFuaSBqb2JzIHN0eWxpbmcsIG1vYmlsZS1mcmllbmRseQotIGBzY3JpcHQuanNgIOKAlCBqb2IgZGF0YSArIHNlYXJjaC9maWx0ZXIgcmVuZGVyaW5nCgojIyBIb3cgZGFpbHkgdXBkYXRlcyBhcmUgYWRkZWQKCjEuIFB1Ymxpc2ggdGhlIG5ldyBqb2Igb24gdGhlIEJsb2dnZXIgYmxvZyBmaXJzdCAob2ZmaWNpYWwgc291cmNlIG9ubHksCiAgIGRlYWRsaW5lIGFmdGVyIHRvZGF5KS4KMi4gQWRkIG9uZSBlbnRyeSB0byB0aGUgYEpPQlNgIGFycmF5IGF0IHRoZSB0b3Agb2YgYHNjcmlwdC5qc2AKICAgKHRpdGxlLCBvcmcsIHBvc3RzLCBzZXJ2aWNlLCBsb2NhdGlvbiwgZGVhZGxpbmUgYXMgYFlZWVktTU0tRERgLAogICBhbmQgdGhlIGJsb2cgcG9zdCBVUkwpLiBLZWVwIHRoZSBhcnJheSBzb3J0ZWQgYnkgZGVhZGxpbmUuCjMuIFJlbW92ZSBlbnRyaWVzIHdob3NlIGxhc3QgZGF0ZSBoYXMgcGFzc2VkLgo0LiBDb21taXQgYW5kIHB1c2gg4oCUIEdpdEh1YiBQYWdlcyB1cGRhdGVzIGF1dG9tYXRpY2FsbHkgd2l0aGluIGEgbWludXRlIG9yIHR3by4KCiMjIEFkcwoKTm8gYWQgY29kZSBpcyBvbiB0aGUgc2l0ZSB5ZXQuIFRoZXJlIGFyZSB0aHJlZSBjbGVhcmx5LW1hcmtlZCBlbXB0eSBhZCBzbG90cwppbiBgaW5kZXguaHRtbGAgKGA8IS0tIEFEIFNMT1Q6IC4uLiAtLT5gIGNvbW1lbnRzOiB0b3AgYmFubmVyLCBpbi1mZWVkCmJhbm5lciwgZm9vdGVyIGJhbm5lcikuIFdoZW4gYW4gYWQgbmV0d29yayBpcyBjaG9zZW4sIHBhc3RlIGl0cyBjb2RlIHRoZXJlLgoKIyMgRGVwbG95bWVudAoKR2l0SHViIFBhZ2VzLCBzZXJ2ZWQgZnJvbSB0aGUgYG1haW5gIGJyYW5jaCBvZiB0aGlzIHJlcG8KKFNldHRpbmdzIOKGkiBQYWdlcyDihpIgRGVwbG95IGZyb20gYSBicmFuY2gg4oaSIGBtYWluYCAvIGAvIChyb290KWApLgo=
+# Pakistan Jobs Alert — GitHub Pages Website
+
+Live site: https://hasnainacadmeyspc2022-cpu.github.io/pakistan-jobs-alert/
+
+Static mirror of the Blogger blog **Pakistan Jobs Alert**
+(https://pakistanjobsalert7.blogspot.com/) — latest verified government
+jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
+
+## What is on the site
+
+- 21 verified, in-date job posts (checked against official sources on 2026-12-02;
+  3,543 posts in total, plus 3 entries listed by category/specialty),
+  each with title, department, total posts, testing service, last date and a
+  link to the full post on the blog or the official apply portal.
+- New on 2026-12-02: ASF (1,036 posts), PSCA Police Communication Officer (294),
+  Health Punjab Cardiac Surgery Units (345), Pakistan Railways (227),
+  PIMS Islamabad (183), PSCA contract posts (77 seats), NADRA (13 vacancies),
+  Health Punjab BERC via NTS (23).
+- Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
+  The FPSC filter now shows the FPSC 230-post advertisement (deadline 14 Dec 2026).
+  Two posts (CM Punjab consultants, Daanish Schools MD) have no testing
+  service, so they appear under "All" only.
+- "Days left" badge on every card, computed from the last date.
+- About and Contact sections, linking back to the blog.
+
+## Files
+
+- `index.html` — page structure (header, search/filters, job list, About/Contact)
+- `style.css` — green Pakistani jobs styling, mobile-friendly
+- `script.js` — job data + search/filter rendering
+
+## How daily updates are added
+
+1. Publish the new job on the Blogger blog first (official source only,
+   deadline after today).
+2. Add one entry to the `JOBS` array at the top of `script.js`
+   (title, org, posts, service, location, deadline as `YYYY-MM-DD`,
+   and the blog post URL). Keep the array sorted by deadline.
+3. Remove entries whose last date has passed.
+4. Commit and push — GitHub Pages updates automatically within a minute or two.
+
+## Ads
+
+No ad code is on the site yet. There are three clearly-marked empty ad slots
+in `index.html` (`<!-- AD SLOT: ... -->` comments: top banner, in-feed
+banner, footer banner). When an ad network is chosen, paste its code there.
+
+## Deployment
+
+GitHub Pages, served from the `main` branch of this repo
+(Settings → Pages → Deploy from a branch → `main` / `/ (root)`).
