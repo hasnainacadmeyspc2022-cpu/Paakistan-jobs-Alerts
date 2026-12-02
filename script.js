@@ -1,1 +1,251 @@
-Ly8gUGFraXN0YW4gSm9icyBBbGVydCDigJMgam9iIGRhdGEuCi8vIFNvdXJjZTogdGhlIGxpdmUgQmxvZ2dlciBibG9nIGh0dHBzOi8vcGFraXN0YW5qb2JzYWxlcnQ3LmJsb2dzcG90LmNvbS8KLy8gVmVyaWZpZWQgMjAyNi0xMi0wMi4gT25seSBwdWJsaXNoZWQsIGluLWRhdGUgam9icyBhcmUgbGlzdGVkIGhlcmUuCi8vIFRvIGFkZCBhIG5ldyBqb2I6IGNvcHkgb25lIGVudHJ5LCB1cGRhdGUgdGhlIGZpZWxkcywga2VlcCAiZGVhZGxpbmUiIGFzIFlZWVktTU0tREQuCmNvbnN0IEpPQlMgPSBbCiAgewogICAgdGl0bGU6ICJDTSBQdW5qYWIgSW5pdGlhdGl2ZSBKb2JzIDIwMjYg4oCTIENvbnN1bHRhbnQgRG9jdG9ycyAmIFNwZWNpYWxpc3RzLCAxNCBTcGVjaWFsdGllcyIsCiAgICBvcmc6ICJDTSBQdW5qYWIgSW5pdGlhdGl2ZSDigJMgSGVhbHRoIERlcGFydG1lbnQsIEdvdmVybm1lbnQgb2YgUHVuamFiIChJUEwtMTIwMjIpIiwKICAgIHBvc3RzOiAiMTQgc3BlY2lhbHRpZXMiLAogICAgc2VydmljZTogIkdvdmVybm1lbnQiLAogICAgbG9jYXRpb246ICJQdW5qYWIiLAogICAgZGVhZGxpbmU6ICIyMDI2LTEyLTAyIiwKICAgIHVybDogImh0dHBzOi8vcGFraXN0YW5qb2JzYWxlcnQ3LmJsb2dzcG90LmNvbS8yMDI2LzEyL2NtLXB1bmphYi1pbml0aWF0aXZlLWpvYnMtMjAyNi5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJTYWhpd2FsIEluc3RpdHV0ZSBvZiBDYXJkaW9sb2d5IEpvYnMgMjAyNiDigJMgMzMgUG9zdHMgdmlhIE5UUyIsCiAgICBvcmc6ICJTYWhpd2FsIEluc3RpdHV0ZSBvZiBDYXJkaW9sb2d5LCBTYWhpd2FsIiwKICAgIHBvc3RzOiAzMywKICAgIHNlcnZpY2U6ICJOVFMiLAogICAgbG9jYXRpb246ICJTYWhpd2FsLCBQdW5qYWIiLAogICAgZGVhZGxpbmU6ICIyMDI2LTEyLTA0IiwKICAgIHVybDogImh0dHBzOi8vcGFraXN0YW5qb2JzYWxlcnQ3LmJsb2dzcG90LmNvbS8yMDI2LzExL3NhaGl3YWwtaW5zdGl0dXRlLW9mLWNhcmRpb2xvZ3ktam9icy5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJQYWtpc3RhbiBSYWlsd2F5cyBKb2JzIDIwMjYg4oCTIDIyNyBUZWNobmljYWwgUG9zdHMgKEZpdHRlciwgV2VsZGVyLCBDb2FjaCBCdWlsZGVyKSBhdCBNb2doYWxwdXJhIExhaG9yZSIsCiAgICBvcmc6ICJQYWtpc3RhbiBSYWlsd2F5cywgV29ya3Nob3BzIERpdmlzaW9uIE1vZ2hhbHB1cmEgJiBTaWduYWwgU2hvcHMsIExhaG9yZSIsCiAgICBwb3N0czogMjI3LAogICAgc2VydmljZTogIkdvdmVybm1lbnQiLAogICAgbG9jYXRpb246ICJMYWhvcmUsIFB1bmphYiIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMDUiLAogICAgdXJsOiAiaHR0cHM6Ly93d3cucGFrcmFpbC5nb3YucGsvIgogIH0sCiAgewogICAgdGl0bGU6ICJBaXJwb3J0cyBTZWN1cml0eSBGb3JjZSAoQVNGKSBKb2JzIDIwMjYg4oCTIDEsMDM2IFBvc3RzIChBU0ksIENvcnBvcmFsLCBEcml2ZXJzKSB2aWEgam9pbmFzZi5nb3YucGsiLAogICAgb3JnOiAiQWlycG9ydHMgU2VjdXJpdHkgRm9yY2UgKEFTRiksIE1pbmlzdHJ5IG9mIERlZmVuY2UiLAogICAgcG9zdHM6IDEwMzYsCiAgICBzZXJ2aWNlOiAiR292ZXJubWVudCIsCiAgICBsb2NhdGlvbjogIlBha2lzdGFuIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0wNiIsCiAgICB1cmw6ICJodHRwczovL2pvaW5hc2YuZ292LnBrLyIKICB9LAogIHsKICAgIHRpdGxlOiAiTWFuYWdpbmcgRGlyZWN0b3IgRGFhbmlzaCBTY2hvb2xzIEF1dGhvcml0eSBKb2JzIDIwMjYg4oCTIDEgUG9zdCB2aWEgTmF0aW9uYWwgSm9icyBQb3J0YWwiLAogICAgb3JnOiAiRGFhbmlzaCBTY2hvb2xzIEF1dGhvcml0eSwgTWluaXN0cnkgb2YgRmVkZXJhbCBFZHVjYXRpb24iLAogICAgcG9zdHM6IDEsCiAgICBzZXJ2aWNlOiAiR292ZXJubWVudCIsCiAgICBsb2NhdGlvbjogIlBha2lzdGFuIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0wNiIsCiAgICB1cmw6ICJodHRwczovL3Bha2lzdGFuam9ic2FsZXJ0Ny5ibG9nc3BvdC5jb20vMjAyNi8xMi9tYW5hZ2luZy1kaXJlY3Rvci1kYWFuaXNoLXNjaG9vbHMuaHRtbCIKICB9LAogIHsKICAgIHRpdGxlOiAiUFBTQyBBZHZlcnRpc2VtZW50IE5vLiAxMy8yMDI2IOKAkyAyMjUgUG9zdHMgaW4gQ1REIFB1bmphYiBQb2xpY2UgJiBPdGhlciBEZXBhcnRtZW50cyIsCiAgICBvcmc6ICJQdW5qYWIgUHVibGljIFNlcnZpY2UgQ29tbWlzc2lvbiAoUFBTQykiLAogICAgcG9zdHM6IDIyNSwKICAgIHNlcnZpY2U6ICJQUFNDIiwKICAgIGxvY2F0aW9uOiAiUHVuamFiIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0wNyIsCiAgICB1cmw6ICJodHRwczovL3Bha2lzdGFuam9ic2FsZXJ0Ny5ibG9nc3BvdC5jb20vMjAyNi8xMS9wcHNjLWFkdmVydGlzZW1lbnQtbm8tMTMyMDI2LTIyNS1wb3N0cy5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJIZWFsdGggJiBQb3B1bGF0aW9uIERlcGFydG1lbnQgUHVuamFiIEpvYnMgMjAyNiDigJMgMTUwIEhTSVUgUG9zdHMgdmlhIE5UUyIsCiAgICBvcmc6ICJIZWFsdGggJiBQb3B1bGF0aW9uIERlcGFydG1lbnQsIEdvdmVybm1lbnQgb2YgUHVuamFiIChIU0lVKSIsCiAgICBwb3N0czogMTUwLAogICAgc2VydmljZTogIk5UUyIsCiAgICBsb2NhdGlvbjogIlB1bmphYiIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMDkiLAogICAgdXJsOiAiaHR0cHM6Ly9wYWtpc3RhbmpvYnNhbGVydDcuYmxvZ3Nwb3QuY29tLzIwMjYvMTEvaGVhbHRoLXBvcHVsYXRpb24tZGVwYXJ0bWVudC1wdW5qYWIuaHRtbCIKICB9LAogIHsKICAgIHRpdGxlOiAiUmF3YWxwaW5kaSBJbnN0aXR1dGUgb2YgQ2FyZGlvbG9neSBKb2JzIDIwMjYg4oCTIDcgUG9zdHMgYXQgTmF3YXogU2hhcmlmIENhcmRpb2xvZ3kgQ2VudHJlIFNhbWxpIHZpYSBOVFMiLAogICAgb3JnOiAiUmF3YWxwaW5kaSBJbnN0aXR1dGUgb2YgQ2FyZGlvbG9neSAvIE5TQ0MgU2FtbGksIE11cnJlZSIsCiAgICBwb3N0czogNywKICAgIHNlcnZpY2U6ICJOVFMiLAogICAgbG9jYXRpb246ICJNdXJyZWUsIFB1bmphYiIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTIiLAogICAgdXJsOiAiaHR0cHM6Ly9wYWtpc3RhbmpvYnNhbGVydDcuYmxvZ3Nwb3QuY29tLzIwMjYvMTEvcmF3YWxwaW5kaS1pbnN0aXR1dGUtb2YtY2FyZGlvbG9neS1qb2JzLmh0bWwiCiAgfSwKICB7CiAgICB0aXRsZTogIlBJTVMgSXNsYW1hYmFkIEpvYnMgMjAyNiDigJMgMTgzIFBvc3RzIChBc3Npc3RhbnQsIE1pZHdpZmUsIENsZXJrcywgVGVjaG5pY2lhbnMpIHZpYSBOYXRpb25hbCBKb2IgUG9ydGFsIiwKICAgIG9yZzogIlBha2lzdGFuIEluc3RpdHV0ZSBvZiBNZWRpY2FsIFNjaWVuY2VzIChQSU1TKSwgSXNsYW1hYmFkIiwKICAgIHBvc3RzOiAxODMsCiAgICBzZXJ2aWNlOiAiR292ZXJubWVudCIsCiAgICBsb2NhdGlvbjogIklzbGFtYWJhZCIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTMiLAogICAgdXJsOiAiaHR0cHM6Ly9uanAuZ292LnBrLyIKICB9LAogIHsKICAgIHRpdGxlOiAiTkFEUkEgSm9icyAyMDI2IOKAkyBEZXB1dHkvQXNzaXN0YW50IERpcmVjdG9ycywgSnVuaW9yIEV4ZWN1dGl2ZXMgJiBOYWliIFFhc2lkcyAoMTMgVmFjYW5jaWVzKSB2aWEgY2FyZWVycy5uYWRyYS5nb3YucGsiLAogICAgb3JnOiAiTmF0aW9uYWwgRGF0YWJhc2UgJiBSZWdpc3RyYXRpb24gQXV0aG9yaXR5IChOQURSQSkiLAogICAgcG9zdHM6ICIxMyBjYXRlZ29yaWVzIiwKICAgIHNlcnZpY2U6ICJHb3Zlcm5tZW50IiwKICAgIGxvY2F0aW9uOiAiSXNsYW1hYmFkIC8gU2luZGgiLAogICAgZGVhZGxpbmU6ICIyMDI2LTEyLTEzIiwKICAgIHVybDogImh0dHBzOi8vY2FyZWVycy5uYWRyYS5nb3YucGsvIgogIH0sCiAgewogICAgdGl0bGU6ICJDUFBBLUcgSm9icyAyMDI2IOKAkyBEZXB1dHkgTWFuYWdlciAmIEFzc2lzdGFudCBNYW5hZ2VyIElUIFBvc3RzIHZpYSBPVFMiLAogICAgb3JnOiAiQ2VudHJhbCBQb3dlciBQdXJjaGFzaW5nIEFnZW5jeSAoR3VhcmFudGVlKSBMaW1pdGVkIChDUFBBLUcpIiwKICAgIHBvc3RzOiAyLAogICAgc2VydmljZTogIk9UUyIsCiAgICBsb2NhdGlvbjogIklzbGFtYWJhZCIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTQiLAogICAgdXJsOiAiaHR0cHM6Ly9wYWtpc3RhbmpvYnNhbGVydDcuYmxvZ3Nwb3QuY29tLzIwMjYvMTEvY3BwYS1nLWpvYnMtMjAyNi1kZXB1dHktbWFuYWdlci5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJNT0lCIE5JTUFSIEpvYnMgMjAyNiDigJMgNCBJVCAmIFRlY2huaWNhbCBQb3N0cyB2aWEgTlRTIiwKICAgIG9yZzogIk1pbmlzdHJ5IG9mIEluZm9ybWF0aW9uICYgQnJvYWRjYXN0aW5nIOKAkyBEaWdpdGFsIENvbW11bmljYXRpb24gRGVwYXJ0bWVudCAoUHJvamVjdCBOSU1BUikiLAogICAgcG9zdHM6IDQsCiAgICBzZXJ2aWNlOiAiTlRTIiwKICAgIGxvY2F0aW9uOiAiSXNsYW1hYmFkIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0xNCIsCiAgICB1cmw6ICJodHRwczovL3Bha2lzdGFuam9ic2FsZXJ0Ny5ibG9nc3BvdC5jb20vMjAyNi8xMS9tb2liLW5pbWFyLWpvYnMtMjAyNi00LWl0LXRlY2huaWNhbC5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJTUFNDIENvbnNvbGlkYXRlZCBBZHZlcnRpc2VtZW50IE5vLiAwNy8yMDI2IOKAkyA2NyBQb3N0cywgQlMtMTYgdG8gQlMtMTkiLAogICAgb3JnOiAiU2luZGggUHVibGljIFNlcnZpY2UgQ29tbWlzc2lvbiAoU1BTQykiLAogICAgcG9zdHM6IDY3LAogICAgc2VydmljZTogIlNQU0MiLAogICAgbG9jYXRpb246ICJTaW5kaCIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTQiLAogICAgdXJsOiAiaHR0cHM6Ly9wYWtpc3RhbmpvYnNhbGVydDcuYmxvZ3Nwb3QuY29tLzIwMjYvMTEvc3BzYy1jb25zb2xpZGF0ZWQtYWR2ZXJ0aXNlbWVudC1uby5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJGUFNDIEpvYnMgMjAyNiDigJMgQ29uc29saWRhdGVkIEFkdmVydGlzZW1lbnQgTm8uIDRBLzIwMjYgJiA0Qi8yMDI2LCAyMzAgUG9zdHMiLAogICAgb3JnOiAiRmVkZXJhbCBQdWJsaWMgU2VydmljZSBDb21taXNzaW9uIChGUFNDKSIsCiAgICBwb3N0czogMjMwLAogICAgc2VydmljZTogIkZQU0MiLAogICAgbG9jYXRpb246ICJQYWtpc3RhbiIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTQiLAogICAgdXJsOiAiaHR0cHM6Ly9wYWtpc3RhbmpvYnNhbGVydDcuYmxvZ3Nwb3QuY29tLzIwMjYvMTIvZnBzYy1qb2JzLTIwMjYtY29uc29saWRhdGVkLmh0bWwiCiAgfSwKICB7CiAgICB0aXRsZTogIlB1bmphYiBTYWZlIENpdGllcyBBdXRob3JpdHkgKFBTQ0EpIEpvYnMgMjAyNiDigJMgNjggUG9zdHMsIDc3IFNlYXRzIChDb250cmFjdCkgdmlhIGhyLnBzY2EuZ29wLnBrIiwKICAgIG9yZzogIlB1bmphYiBTYWZlIENpdGllcyBBdXRob3JpdHkgKFBTQ0EpIiwKICAgIHBvc3RzOiA3NywKICAgIHNlcnZpY2U6ICJHb3Zlcm5tZW50IiwKICAgIGxvY2F0aW9uOiAiUHVuamFiIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0xNCIsCiAgICB1cmw6ICJodHRwczovL3Bha2lzdGFuam9ic2FsZXJ0Ny5ibG9nc3BvdC5jb20vMjAyNi8xMi9wdW5qYWItc2FmZS1jaXRpZXMtYXV0aG9yaXR5LXBzY2Etam9icy5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJPcGVuIFRlc3RpbmcgU2VydmljZSAoT1RTKSBKb2JzIDIwMjYg4oCTIFRlc3QgQ2VudHJlIFN0YWZmIE9wcG9ydHVuaXRpZXMsIDYgQ2F0ZWdvcmllcyIsCiAgICBvcmc6ICJPcGVuIFRlc3RpbmcgU2VydmljZSAoT1RTKSIsCiAgICBwb3N0czogIjYgY2F0ZWdvcmllcyIsCiAgICBzZXJ2aWNlOiAiT1RTIiwKICAgIGxvY2F0aW9uOiAiQWNyb3NzIFBha2lzdGFuIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0xNSIsCiAgICB1cmw6ICJodHRwczovL3Bha2lzdGFuam9ic2FsZXJ0Ny5ibG9nc3BvdC5jb20vMjAyNi8xMS9vcGVuLXRlc3Rpbmctc2VydmljZS1vdHMtam9icy0yMDI2LXRlc3QuaHRtbCIKICB9LAogIHsKICAgIHRpdGxlOiAiU1RTIFNpbmRoIEFncmljdWx0dXJlIEpvYnMgMjAyNiDigJMgRmllbGQgQXNzaXN0YW50IChCUFMtMTEpLCA2MzUgUG9zdHMiLAogICAgb3JnOiAiQWdyaWN1bHR1cmUgRGVwYXJ0bWVudCwgR292ZXJubWVudCBvZiBTaW5kaCAodmlhIFNUUykiLAogICAgcG9zdHM6IDYzNSwKICAgIHNlcnZpY2U6ICJTVFMiLAogICAgbG9jYXRpb246ICJTaW5kaCIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTUiLAogICAgdXJsOiAiaHR0cHM6Ly9wYWtpc3RhbmpvYnNhbGVydDcuYmxvZ3Nwb3QuY29tLzIwMjYvMTEvc3RzLXNpbmRoLWFncmljdWx0dXJlLWpvYnMtMjAyNi1maWVsZC5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJQdW5qYWIgU2FmZSBDaXRpZXMgQXV0aG9yaXR5IChQU0NBKSBQb2xpY2UgQ29tbXVuaWNhdGlvbiBPZmZpY2VyIEpvYnMgMjAyNiDigJMgMjk0IFBvc3RzIHZpYSBOVFMiLAogICAgb3JnOiAiUHVuamFiIFNhZmUgQ2l0aWVzIEF1dGhvcml0eSAoUFNDQSkiLAogICAgcG9zdHM6IDI5NCwKICAgIHNlcnZpY2U6ICJOVFMiLAogICAgbG9jYXRpb246ICJQdW5qYWIiLAogICAgZGVhZGxpbmU6ICIyMDI2LTEyLTE1IiwKICAgIHVybDogImh0dHBzOi8vcGFraXN0YW5qb2JzYWxlcnQ3LmJsb2dzcG90LmNvbS8yMDI2LzEyL3B1bmphYi1zYWZlLWNpdGllcy1hdXRob3JpdHktcHNjYS5odG1sIgogIH0sCiAgewogICAgdGl0bGU6ICJIZWFsdGggJiBQb3B1bGF0aW9uIERlcGFydG1lbnQgUHVuamFiIEpvYnMgMjAyNiDigJMgMzQ1IENhcmRpYWMgU3VyZ2VyeSBVbml0IFBvc3RzIGF0IDE1IERIUSBIb3NwaXRhbHMiLAogICAgb3JnOiAiSGVhbHRoICYgUG9wdWxhdGlvbiBEZXBhcnRtZW50LCBHb3Zlcm5tZW50IG9mIFB1bmphYiIsCiAgICBwb3N0czogMzQ1LAogICAgc2VydmljZTogIkdvdmVybm1lbnQiLAogICAgbG9jYXRpb246ICJQdW5qYWIiLAogICAgZGVhZGxpbmU6ICIyMDI2LTEyLTE1IiwKICAgIHVybDogImh0dHBzOi8vam9icy5wc2hlYWx0aHB1bmphYi5nb3YucGsvIgogIH0sCiAgewogICAgdGl0bGU6ICJRQVRQTCBKb2JzIDIwMjYg4oCTIE1hbmFnZW1lbnQgVHJhaW5lZSBPZmZpY2VyIChNVE8pLCA0IFBvc3RzIHZpYSBOVFMiLAogICAgb3JnOiAiUXVhaWQtZS1BemFtIFRoZXJtYWwgUG93ZXIgKFB2dCkgTHRkIChRQVRQTCkiLAogICAgcG9zdHM6IDQsCiAgICBzZXJ2aWNlOiAiTlRTIiwKICAgIGxvY2F0aW9uOiAiUHVuamFiIiwKICAgIGRlYWRsaW5lOiAiMjAyNi0xMi0xOCIsCiAgICB1cmw6ICJodHRwczovL3Bha2lzdGFuam9ic2FsZXJ0Ny5ibG9nc3BvdC5jb20vMjAyNi8xMi9xYXRwbC1qb2JzLTIwMjYtbWFuYWdlbWVudC10cmFpbmVlLmh0bWwiCiAgfSwKICB7CiAgICB0aXRsZTogIkhlYWx0aCAmIFBvcHVsYXRpb24gRGVwYXJ0bWVudCBQdW5qYWIgKEJFUkMpIEpvYnMgMjAyNiDigJMgMjMgUG9zdHMgdmlhIE5UUyIsCiAgICBvcmc6ICJIZWFsdGggJiBQb3B1bGF0aW9uIERlcGFydG1lbnQsIEdvdmVybm1lbnQgb2YgUHVuamFiIChCRVJDKSIsCiAgICBwb3N0czogMjMsCiAgICBzZXJ2aWNlOiAiTlRTIiwKICAgIGxvY2F0aW9uOiAiTGFob3JlIC8gU2FyZ29kaGEgLyBNdWx0YW4sIFB1bmphYiIsCiAgICBkZWFkbGluZTogIjIwMjYtMTItMTgiLAogICAgdXJsOiAiaHR0cHM6Ly93d3cubnRzLm9yZy5way8iCiAgfSwKXTsKCmNvbnN0IGpvYnNFbCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoIi5qb2JzIik7CmNvbnN0IGVtcHR5RWwgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZW1wdHkiKTsKY29uc3Qgc2VhcmNoRWwgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic2VhcmNoIik7CmxldCBhY3RpdmVGaWx0ZXIgPSAiQWxsIjsKCmZ1bmN0aW9uIGZtdERhdGUoaXNvKSB7CiAgY29uc3QgZCA9IG5ldyBEYXRlKGlzbyArICJUMDA6MDA6MDAiKTsKICByZXR1cm4gZC50b0xvY2FsZURhdGVTdHJpbmcoImVuLUdCIiwgeyBkYXk6ICJudW1lcmljIiwgbW9udGg6ICJsb25nIiwgeWVhcjogIm51bWVyaWMiIH0pOwp9CgpmdW5jdGlvbiBkYXlzTGVmdChpc28pIHsKICBjb25zdCBub3cgPSBuZXcgRGF0ZSgpOyBub3cuc2V0SG91cnMoMCwgMCwgMCwgMCk7CiAgY29uc3QgZW5kID0gbmV3IERhdGUoaXNvICsgIlQwMDowMDowMCIpOwogIHJldHVybiBNYXRoLnJvdW5kKChlbmQgLSBub3cpIC8gODY0MDAwMDApOwp9CgpmdW5jdGlvbiByZW5kZXIoKSB7CiAgY29uc3QgcSA9IHNlYXJjaEVsLnZhbHVlLnRyaW0oKS50b0xvd2VyQ2FzZSgpOwogIGNvbnN0IGxpc3QgPSBKT0JTLmZpbHRlcihqID0+IHsKICAgIGlmIChhY3RpdmVGaWx0ZXIgIT09ICJBbGwiICYmIGouc2VydmljZSAhPT0gYWN0aXZlRmlsdGVyKSByZXR1cm4gZmFsc2U7CiAgICBpZiAoIXEpIHJldHVybiB0cnVlOwogICAgcmV0dXJuIChqLnRpdGxlICsgIiAiICsgai5vcmcgKyAiICIgKyBqLmxvY2F0aW9uICsgIiAiICsgai5zZXJ2aWNlKS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKHEpOwogIH0pOwogIGVtcHR5RWwuaGlkZGVuID0gbGlzdC5sZW5ndGggPiAwOwogIGpvYnNFbC5pbm5lckhUTUwgPSBsaXN0Lm1hcChqID0+IHsKICAgIGNvbnN0IGxlZnQgPSBkYXlzTGVmdChqLmRlYWRsaW5lKTsKICAgIGNvbnN0IGJhZGdlID0gbGVmdCA8IDAKICAgICAgPyBgPHNwYW4gY2xhc3M9ImJhZGdlIGNsb3NlZCI+Q2xvc2VkPC9zcGFuPmAKICAgICAgOiBsZWZ0IDw9IDMKICAgICAgICA/IGA8c3BhbiBjbGFzcz0iYmFkZ2Ugc29vbiI+JHtsZWZ0ID09PSAwID8gIkxhc3QgZGF5IHRvZGF5ISIgOiBsZWZ0ICsgKGxlZnQgPT09IDEgPyAiIGRheSBsZWZ0IiA6ICIgZGF5cyBsZWZ0Iil9PC9zcGFuPmAKICAgICAgICA6IGA8c3BhbiBjbGFzcz0iYmFkZ2UiPiR7bGVmdH0gZGF5cyBsZWZ0PC9zcGFuPmA7CiAgICByZXR1cm4gYDxhcnRpY2xlIGNsYXNzPSJjYXJkIj4KICAgICAgPGgyPjxhIGhyZWY9IiR7ai51cmx9IiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciI+JHtqLnRpdGxlfTwvYT48L2gyPgogICAgICA8cD48c3Ryb25nPiR7ai5vcmd9PC9zdHJvbmc+IOKAkyAke2oubG9jYXRpb259PC9wPgogICAgICA8ZGl2IGNsYXNzPSJtZXRhIj4KICAgICAgICA8c3BhbiBjbGFzcz0iYmFkZ2UiPiR7ai5zZXJ2aWNlfTwvc3Bhbj4KICAgICAgICA8c3BhbiBjbGFzcz0iYmFkZ2UiPiR7ai5wb3N0c30gUG9zdHM8L3NwYW4+CiAgICAgICAgPHNwYW4gY2xhc3M9ImJhZGdlIGRlYWRsaW5lIj5MYXN0IERhdGU6ICR7Zm10RGF0ZShqLmRlYWRsaW5lKX08L3NwYW4+CiAgICAgICAgJHtiYWRnZX0KICAgICAgPC9kaXY+CiAgICAgIDxhIGNsYXNzPSJhcHBseSIgaHJlZj0iJHtqLnVybH0iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5WaWV3IERldGFpbHMgJmFtcDsgQXBwbHkg4oaSPC9hPgogICAgPC9hcnRpY2xlPmA7CiAgfSkuam9pbigiIik7Cn0KCmRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJmaWx0ZXJzIikuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCBlID0+IHsKICBjb25zdCBidG4gPSBlLnRhcmdldC5jbG9zZXN0KCJidXR0b25bZGF0YS1maWx0ZXJdIik7CiAgaWYgKCFidG4pIHJldHVybjsKICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCIjZmlsdGVycyBidXR0b24iKS5mb3JFYWNoKGIgPT4gYi5jbGFzc0xpc3QucmVtb3ZlKCJhY3RpdmUiKSk7CiAgYnRuLmNsYXNzTGlzdC5hZGQoImFjdGl2ZSIpOwogIGFjdGl2ZUZpbHRlciA9IGJ0bi5kYXRhc2V0LmZpbHRlcjsKICByZW5kZXIoKTsKfSk7CnNlYXJjaEVsLmFkZEV2ZW50TGlzdGVuZXIoImlucHV0IiwgcmVuZGVyKTsKcmVuZGVyKCk7Cg==
+// Pakistan Jobs Alert – job data.
+// Source: the live Blogger blog https://pakistanjobsalert7.blogspot.com/
+// Verified 2026-12-02. Only published, in-date jobs are listed here.
+// To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
+const JOBS = [
+  {
+    title: "CM Punjab Initiative Jobs 2026 – Consultant Doctors & Specialists, 14 Specialties",
+    org: "CM Punjab Initiative – Health Department, Government of Punjab (IPL-12022)",
+    posts: "14 specialties",
+    service: "Government",
+    location: "Punjab",
+    deadline: "2026-12-02",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/cm-punjab-initiative-jobs-2026.html"
+  },
+  {
+    title: "Sahiwal Institute of Cardiology Jobs 2026 – 33 Posts via NTS",
+    org: "Sahiwal Institute of Cardiology, Sahiwal",
+    posts: 33,
+    service: "NTS",
+    location: "Sahiwal, Punjab",
+    deadline: "2026-12-04",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/sahiwal-institute-of-cardiology-jobs.html"
+  },
+  {
+    title: "Pakistan Railways Jobs 2026 – 227 Technical Posts (Fitter, Welder, Coach Builder) at Moghalpura Lahore",
+    org: "Pakistan Railways, Workshops Division Moghalpura & Signal Shops, Lahore",
+    posts: 227,
+    service: "Government",
+    location: "Lahore, Punjab",
+    deadline: "2026-12-05",
+    url: "https://www.pakrail.gov.pk/"
+  },
+  {
+    title: "Airports Security Force (ASF) Jobs 2026 – 1,036 Posts (ASI, Corporal, Drivers) via joinasf.gov.pk",
+    org: "Airports Security Force (ASF), Ministry of Defence",
+    posts: 1036,
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-06",
+    url: "https://joinasf.gov.pk/"
+  },
+  {
+    title: "Managing Director Daanish Schools Authority Jobs 2026 – 1 Post via National Jobs Portal",
+    org: "Daanish Schools Authority, Ministry of Federal Education",
+    posts: 1,
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-06",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/managing-director-daanish-schools.html"
+  },
+  {
+    title: "PPSC Advertisement No. 13/2026 – 225 Posts in CTD Punjab Police & Other Departments",
+    org: "Punjab Public Service Commission (PPSC)",
+    posts: 225,
+    service: "PPSC",
+    location: "Punjab",
+    deadline: "2026-12-07",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/ppsc-advertisement-no-132026-225-posts.html"
+  },
+  {
+    title: "Health & Population Department Punjab Jobs 2026 – 150 HSIU Posts via NTS",
+    org: "Health & Population Department, Government of Punjab (HSIU)",
+    posts: 150,
+    service: "NTS",
+    location: "Punjab",
+    deadline: "2026-12-09",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/health-population-department-punjab.html"
+  },
+  {
+    title: "Rawalpindi Institute of Cardiology Jobs 2026 – 7 Posts at Nawaz Sharif Cardiology Centre Samli via NTS",
+    org: "Rawalpindi Institute of Cardiology / NSCC Samli, Murree",
+    posts: 7,
+    service: "NTS",
+    location: "Murree, Punjab",
+    deadline: "2026-12-12",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/rawalpindi-institute-of-cardiology-jobs.html"
+  },
+  {
+    title: "PIMS Islamabad Jobs 2026 – 183 Posts (Assistant, Midwife, Clerks, Technicians) via National Job Portal",
+    org: "Pakistan Institute of Medical Sciences (PIMS), Islamabad",
+    posts: 183,
+    service: "Government",
+    location: "Islamabad",
+    deadline: "2026-12-13",
+    url: "https://njp.gov.pk/"
+  },
+  {
+    title: "NADRA Jobs 2026 – Deputy/Assistant Directors, Junior Executives & Naib Qasids (13 Vacancies) via careers.nadra.gov.pk",
+    org: "National Database & Registration Authority (NADRA)",
+    posts: "13 categories",
+    service: "Government",
+    location: "Islamabad / Sindh",
+    deadline: "2026-12-13",
+    url: "https://careers.nadra.gov.pk/"
+  },
+  {
+    title: "CPPA-G Jobs 2026 – Deputy Manager & Assistant Manager IT Posts via OTS",
+    org: "Central Power Purchasing Agency (Guarantee) Limited (CPPA-G)",
+    posts: 2,
+    service: "OTS",
+    location: "Islamabad",
+    deadline: "2026-12-14",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/cppa-g-jobs-2026-deputy-manager.html"
+  },
+  {
+    title: "MOIB NIMAR Jobs 2026 – 4 IT & Technical Posts via NTS",
+    org: "Ministry of Information & Broadcasting – Digital Communication Department (Project NIMAR)",
+    posts: 4,
+    service: "NTS",
+    location: "Islamabad",
+    deadline: "2026-12-14",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/moib-nimar-jobs-2026-4-it-technical.html"
+  },
+  {
+    title: "SPSC Consolidated Advertisement No. 07/2026 – 67 Posts, BS-16 to BS-19",
+    org: "Sindh Public Service Commission (SPSC)",
+    posts: 67,
+    service: "SPSC",
+    location: "Sindh",
+    deadline: "2026-12-14",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/spsc-consolidated-advertisement-no.html"
+  },
+  {
+    title: "FPSC Jobs 2026 – Consolidated Advertisement No. 4A/2026 & 4B/2026, 230 Posts",
+    org: "Federal Public Service Commission (FPSC)",
+    posts: 230,
+    service: "FPSC",
+    location: "Pakistan",
+    deadline: "2026-12-14",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fpsc-jobs-2026-consolidated.html"
+  },
+  {
+    title: "Punjab Safe Cities Authority (PSCA) Jobs 2026 – 68 Posts, 77 Seats (Contract) via hr.psca.gop.pk",
+    org: "Punjab Safe Cities Authority (PSCA)",
+    posts: 77,
+    service: "Government",
+    location: "Punjab",
+    deadline: "2026-12-14",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-safe-cities-authority-psca-jobs.html"
+  },
+  {
+    title: "Open Testing Service (OTS) Jobs 2026 – Test Centre Staff Opportunities, 6 Categories",
+    org: "Open Testing Service (OTS)",
+    posts: "6 categories",
+    service: "OTS",
+    location: "Across Pakistan",
+    deadline: "2026-12-15",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/open-testing-service-ots-jobs-2026-test.html"
+  },
+  {
+    title: "STS Sindh Agriculture Jobs 2026 – Field Assistant (BPS-11), 635 Posts",
+    org: "Agriculture Department, Government of Sindh (via STS)",
+    posts: 635,
+    service: "STS",
+    location: "Sindh",
+    deadline: "2026-12-15",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/11/sts-sindh-agriculture-jobs-2026-field.html"
+  },
+  {
+    title: "Punjab Safe Cities Authority (PSCA) Police Communication Officer Jobs 2026 – 294 Posts via NTS",
+    org: "Punjab Safe Cities Authority (PSCA)",
+    posts: 294,
+    service: "NTS",
+    location: "Punjab",
+    deadline: "2026-12-15",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-safe-cities-authority-psca.html"
+  },
+  {
+    title: "Health & Population Department Punjab Jobs 2026 – 345 Cardiac Surgery Unit Posts at 15 DHQ Hospitals",
+    org: "Health & Population Department, Government of Punjab",
+    posts: 345,
+    service: "Government",
+    location: "Punjab",
+    deadline: "2026-12-15",
+    url: "https://jobs.pshealthpunjab.gov.pk/"
+  },
+  {
+    title: "QATPL Jobs 2026 – Management Trainee Officer (MTO), 4 Posts via NTS",
+    org: "Quaid-e-Azam Thermal Power (Pvt) Ltd (QATPL)",
+    posts: 4,
+    service: "NTS",
+    location: "Punjab",
+    deadline: "2026-12-18",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/qatpl-jobs-2026-management-trainee.html"
+  },
+  {
+    title: "Health & Population Department Punjab (BERC) Jobs 2026 – 23 Posts via NTS",
+    org: "Health & Population Department, Government of Punjab (BERC)",
+    posts: 23,
+    service: "NTS",
+    location: "Lahore / Sargodha / Multan, Punjab",
+    deadline: "2026-12-18",
+    url: "https://www.nts.org.pk/"
+  },
+];
+
+const jobsEl = document.querySelector(".jobs");
+const emptyEl = document.getElementById("empty");
+const searchEl = document.getElementById("search");
+let activeFilter = "All";
+
+function fmtDate(iso) {
+  const d = new Date(iso + "T00:00:00");
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+}
+
+function daysLeft(iso) {
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  const end = new Date(iso + "T00:00:00");
+  return Math.round((end - now) / 86400000);
+}
+
+function render() {
+  const q = searchEl.value.trim().toLowerCase();
+  const list = JOBS.filter(j => {
+    if (activeFilter !== "All" && j.service !== activeFilter) return false;
+    if (!q) return true;
+    return (j.title + " " + j.org + " " + j.location + " " + j.service).toLowerCase().includes(q);
+  });
+  emptyEl.hidden = list.length > 0;
+  jobsEl.innerHTML = list.map(j => {
+    const left = daysLeft(j.deadline);
+    const badge = left < 0
+      ? `<span class="badge closed">Closed</span>`
+      : left <= 3
+        ? `<span class="badge soon">${left === 0 ? "Last day today!" : left + (left === 1 ? " day left" : " days left")}</span>`
+        : `<span class="badge">${left} days left</span>`;
+    return `<article class="card">
+      <h2><a href="${j.url}" target="_blank" rel="noopener">${j.title}</a></h2>
+      <p><strong>${j.org}</strong> – ${j.location}</p>
+      <div class="meta">
+        <span class="badge">${j.service}</span>
+        <span class="badge">${j.posts} Posts</span>
+        <span class="badge deadline">Last Date: ${fmtDate(j.deadline)}</span>
+        ${badge}
+      </div>
+      <a class="apply" href="${j.url}" target="_blank" rel="noopener">View Details &amp; Apply →</a>
+    </article>`;
+  }).join("");
+}
+
+document.getElementById("filters").addEventListener("click", e => {
+  const btn = e.target.closest("button[data-filter]");
+  if (!btn) return;
+  document.querySelectorAll("#filters button").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  activeFilter = btn.dataset.filter;
+  render();
+});
+searchEl.addEventListener("input", render);
+render();
