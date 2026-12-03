@@ -1,17 +1,8 @@
 // Pakistan Jobs Alert – job data.
 // Source: the live Blogger blog https://pakistanjobsalert7.blogspot.com/
-// Verified 2026-12-02. Only published, in-date jobs are listed here.
+// Verified 2026-12-03. Only published, in-date jobs are listed here.
 // To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
 const JOBS = [
-  {
-    title: "CM Punjab Initiative Jobs 2026 – Consultant Doctors & Specialists, 14 Specialties",
-    org: "CM Punjab Initiative – Health Department, Government of Punjab (IPL-12022)",
-    posts: "14 specialties",
-    service: "Government",
-    location: "Punjab",
-    deadline: "2026-12-02",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/cm-punjab-initiative-jobs-2026.html"
-  },
   {
     title: "Sahiwal Institute of Cardiology Jobs 2026 – 33 Posts via NTS",
     org: "Sahiwal Institute of Cardiology, Sahiwal",
@@ -20,24 +11,6 @@ const JOBS = [
     location: "Sahiwal, Punjab",
     deadline: "2026-12-04",
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/sahiwal-institute-of-cardiology-jobs.html"
-  },
-  {
-    title: "Pakistan Railways Jobs 2026 – 227 Technical Posts (Fitter, Welder, Coach Builder) at Moghalpura Lahore",
-    org: "Pakistan Railways, Workshops Division Moghalpura & Signal Shops, Lahore",
-    posts: 227,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-05",
-    url: "https://www.pakrail.gov.pk/"
-  },
-  {
-    title: "Airports Security Force (ASF) Jobs 2026 – 1,036 Posts (ASI, Corporal, Drivers) via joinasf.gov.pk",
-    org: "Airports Security Force (ASF), Ministry of Defence",
-    posts: 1036,
-    service: "Government",
-    location: "Pakistan",
-    deadline: "2026-12-06",
-    url: "https://joinasf.gov.pk/"
   },
   {
     title: "Managing Director Daanish Schools Authority Jobs 2026 – 1 Post via National Jobs Portal",
@@ -76,24 +49,6 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/rawalpindi-institute-of-cardiology-jobs.html"
   },
   {
-    title: "PIMS Islamabad Jobs 2026 – 183 Posts (Assistant, Midwife, Clerks, Technicians) via National Job Portal",
-    org: "Pakistan Institute of Medical Sciences (PIMS), Islamabad",
-    posts: 183,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-13",
-    url: "https://njp.gov.pk/"
-  },
-  {
-    title: "NADRA Jobs 2026 – Deputy/Assistant Directors, Junior Executives & Naib Qasids (13 Vacancies) via careers.nadra.gov.pk",
-    org: "National Database & Registration Authority (NADRA)",
-    posts: "13 categories",
-    service: "Government",
-    location: "Islamabad / Sindh",
-    deadline: "2026-12-13",
-    url: "https://careers.nadra.gov.pk/"
-  },
-  {
     title: "CPPA-G Jobs 2026 – Deputy Manager & Assistant Manager IT Posts via OTS",
     org: "Central Power Purchasing Agency (Guarantee) Limited (CPPA-G)",
     posts: 2,
@@ -130,11 +85,11 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/fpsc-jobs-2026-consolidated.html"
   },
   {
-    title: "Punjab Safe Cities Authority (PSCA) Jobs 2026 – 68 Posts, 77 Seats (Contract) via hr.psca.gop.pk",
+    title: "Punjab Safe Cities Authority (PSCA) Jobs 2026 – 68 Posts, 77 Seats",
     org: "Punjab Safe Cities Authority (PSCA)",
-    posts: 77,
+    posts: "68 posts, 77 seats",
     service: "Government",
-    location: "Punjab",
+    location: "Lahore, Punjab",
     deadline: "2026-12-14",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-safe-cities-authority-psca-jobs.html"
   },
@@ -161,18 +116,27 @@ const JOBS = [
     org: "Punjab Safe Cities Authority (PSCA)",
     posts: 294,
     service: "NTS",
-    location: "Punjab",
+    location: "Lahore, Punjab",
     deadline: "2026-12-15",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-safe-cities-authority-psca.html"
   },
   {
-    title: "Health & Population Department Punjab Jobs 2026 – 345 Cardiac Surgery Unit Posts at 15 DHQ Hospitals",
+    title: "Cardiac Surgery Units Jobs 2026 – 345 Posts at 15 DHQ Hospitals, Punjab",
     org: "Health & Population Department, Government of Punjab",
     posts: 345,
     service: "Government",
     location: "Punjab",
     deadline: "2026-12-15",
-    url: "https://jobs.pshealthpunjab.gov.pk/"
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/cardiac-surgery-units-jobs-2026-345.html"
+  },
+  {
+    title: "KPPSC Advertisement No. 10/2026 – 176 Posts, BPS-15 to BPS-18",
+    org: "Khyber Pakhtunkhwa Public Service Commission (KPPSC)",
+    posts: 176,
+    service: "KPPSC",
+    location: "Khyber Pakhtunkhwa",
+    deadline: "2026-12-17",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/kppsc-advertisement-no-102026-176-posts.html"
   },
   {
     title: "QATPL Jobs 2026 – Management Trainee Officer (MTO), 4 Posts via NTS",
@@ -184,14 +148,23 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/qatpl-jobs-2026-management-trainee.html"
   },
   {
-    title: "Health & Population Department Punjab (BERC) Jobs 2026 – 23 Posts via NTS",
-    org: "Health & Population Department, Government of Punjab (BERC)",
+    title: "BERC Punjab Jobs 2026 – 23 Posts via NTS (Biomedical Equipment Resource Centre)",
+    org: "Health & Population Department, Government of Punjab",
     posts: 23,
     service: "NTS",
-    location: "Lahore / Sargodha / Multan, Punjab",
+    location: "Punjab",
     deadline: "2026-12-18",
-    url: "https://www.nts.org.pk/"
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/berc-punjab-jobs-2026-23-posts-via-nts.html"
   },
+  {
+    title: "BERC Senior Jobs 2026 – 26 Posts, Principal & District Clinical Engineer",
+    org: "Health & Population Department, Government of Punjab",
+    posts: 26,
+    service: "Government",
+    location: "Punjab",
+    deadline: "2026-12-18",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/berc-senior-jobs-2026-26-posts.html"
+  }
 ];
 
 const jobsEl = document.querySelector(".jobs");
