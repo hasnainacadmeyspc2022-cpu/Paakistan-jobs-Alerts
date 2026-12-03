@@ -13,6 +13,15 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/sahiwal-institute-of-cardiology-jobs.html"
   },
   {
+    title: "Pakistan Railways Jobs 2026 – 227 Technical Posts, BPS-06",
+    org: "Pakistan Railways – Workshops Division, Moghalpura & Signal Shops, Lahore",
+    posts: 227,
+    service: "Government",
+    location: "Lahore, Punjab",
+    deadline: "2026-12-05",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-railways-jobs-2026-227.html"
+  },
+  {
     title: "Managing Director Daanish Schools Authority Jobs 2026 – 1 Post via National Jobs Portal",
     org: "Daanish Schools Authority, Ministry of Federal Education",
     posts: 1,
@@ -20,6 +29,24 @@ const JOBS = [
     location: "Pakistan",
     deadline: "2026-12-06",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/managing-director-daanish-schools.html"
+  },
+  {
+    title: "Airport Security Force (ASF) Jobs 2026 – 1,036 Posts, Ministry of Defence",
+    org: "Airport Security Force (ASF), Ministry of Defence",
+    posts: 1036,
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-06",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/airport-security-force-asf-jobs-2026.html"
+  },
+  {
+    title: "NADRA Jobs 2026 – 13 Categories, Most Close 6 Dec 2026",
+    org: "National Database & Registration Authority (NADRA)",
+    posts: "13 categories",
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-06",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/nadra-jobs-2026-13-categories-last-date.html"
   },
   {
     title: "PPSC Advertisement No. 13/2026 – 225 Posts in CTD Punjab Police & Other Departments",
@@ -47,6 +74,15 @@ const JOBS = [
     location: "Murree, Punjab",
     deadline: "2026-12-12",
     url: "https://pakistanjobsalert7.blogspot.com/2026/11/rawalpindi-institute-of-cardiology-jobs.html"
+  },
+  {
+    title: "PIMS Islamabad Jobs 2026 – 183 Posts, 45 Categories",
+    org: "Pakistan Institute of Medical Sciences (PIMS), Islamabad",
+    posts: 183,
+    service: "Government",
+    location: "Islamabad",
+    deadline: "2026-12-13",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pims-islamabad-jobs-2026-183-posts-45.html"
   },
   {
     title: "CPPA-G Jobs 2026 – Deputy Manager & Assistant Manager IT Posts via OTS",

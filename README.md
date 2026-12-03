@@ -1,6 +1,6 @@
 # Pakistan Jobs Alert — GitHub Pages Website
 
-Live site: https://hasnainacadmeyspc2022-cpu.github.io/pakistan-jobs-alert/
+Live site: https://hasnainacadmeyspc2022-cpu.github.io/Paakistan-jobs-Alerts/
 
 Static mirror of the Blogger blog **Pakistan Jobs Alert**
 (https://pakistanjobsalert7.blogspot.com/) — latest verified government
@@ -8,14 +8,15 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
 
 ## What is on the site
 
-- 21 verified, in-date job posts (checked against official sources on 2026-12-02;
-  3,543 posts in total, plus 3 entries listed by category/specialty),
+- 22 verified, in-date job posts (checked against official sources on 2026-12-03;
+  3,668 posts in total, plus 3 entries listed by category/specialty),
   each with title, department, total posts, testing service, last date and a
   link to the full post on the blog or the official apply portal.
-- New on 2026-12-02: ASF (1,036 posts), PSCA Police Communication Officer (294),
-  Health Punjab Cardiac Surgery Units (345), Pakistan Railways (227),
-  PIMS Islamabad (183), PSCA contract posts (77 seats), NADRA (13 vacancies),
-  Health Punjab BERC via NTS (23).
+- New on 2026-12-02: PSCA Police Communication Officer (294),
+  Health Punjab Cardiac Surgery Units (345), PSCA contract posts (77 seats),
+  Health Punjab BERC via NTS (23). New on 2026-12-03: KPPSC (176 posts),
+  BERC Senior (26 posts); restored 2026-12-03: ASF (1,036 posts),
+  Pakistan Railways (227), PIMS Islamabad (183), NADRA (13 categories).
 - Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
   The FPSC filter now shows the FPSC 230-post advertisement (deadline 14 Dec 2026).
   Two posts (CM Punjab consultants, Daanish Schools MD) have no testing
