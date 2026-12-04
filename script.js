@@ -2,7 +2,17 @@
 // Source: the live Blogger blog https://pakistanjobsalert7.blogspot.com/
 // Verified 2026-12-04. Only published, in-date jobs are listed here.
 // To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
+// If no last date is announced yet, use deadline: "Not announced" (shown as-is, no countdown).
 const JOBS = [
+  {
+    title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
+    org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
+    posts: 14000,
+    service: "Government",
+    location: "Sindh",
+    deadline: "Not announced",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"
+  },
   {
     title: "Pakistan Railways Jobs 2026 – 227 Technical Posts, BPS-06",
     org: "Pakistan Railways – Workshops Division, Moghalpura & Signal Shops, Lahore",
@@ -507,6 +517,7 @@ let activeFilter = "All";
 
 function fmtDate(iso) {
   const d = new Date(iso + "T00:00:00");
+  if (isNaN(d)) return iso;
   return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 }
 
@@ -526,7 +537,9 @@ function render() {
   emptyEl.hidden = list.length > 0;
   jobsEl.innerHTML = list.map(j => {
     const left = daysLeft(j.deadline);
-    const badge = left < 0
+    const badge = isNaN(left)
+      ? `<span class="badge soon">Register now</span>`
+      : left < 0
       ? `<span class="badge closed">Closed</span>`
       : left <= 3
         ? `<span class="badge soon">${left === 0 ? "Last day today!" : left + (left === 1 ? " day left" : " days left")}</span>`
