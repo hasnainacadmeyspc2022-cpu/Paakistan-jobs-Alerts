@@ -8,8 +8,8 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
 
 ## What is on the site
 
-- 22 verified, in-date job posts (checked against official sources on 2026-12-03;
-  3,668 posts in total, plus 3 entries listed by category/specialty),
+- 78 verified, in-date job posts (checked against official sources on 2026-12-05;
+  about 8,239 posts in total), plus the PM Youth Chromebook Scheme entry,
   each with title, department, total posts, testing service, last date and a
   link to the full post on the blog or the official apply portal.
 - New on 2026-12-02: PSCA Police Communication Officer (294),
@@ -17,6 +17,10 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
   Health Punjab BERC via NTS (23). New on 2026-12-03: KPPSC (176 posts),
   BERC Senior (26 posts); restored 2026-12-03: ASF (1,036 posts),
   Pakistan Railways (227), PIMS Islamabad (183), NADRA (13 categories).
+- New on 2026-12-05: FBR Customs Balochistan Quota (57), ECP Khyber Pakhtunkhwa (53),
+  Deputy Commissioner Sukkur (53), Revenue Department Makran (45), BFSA Quetta (47),
+  MoST PM&E Cell (29); removed expired: Rescue 1122 Punjab (310),
+  Pakistan Railways (227), Finance Division Debt Management Office (2).
 - Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
   The FPSC filter now shows the FPSC 230-post advertisement (deadline 14 Dec 2026).
   Two posts (CM Punjab consultants, Daanish Schools MD) have no testing
