@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hasnainacadmeyspc2022-cpu.github.io/Paakistan-jobs-Alerts/sitemap.xml
