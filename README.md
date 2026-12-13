@@ -8,8 +8,8 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
 
 ## What is on the site
 
-- 113 verified, in-date job posts (checked against official sources on 2026-12-06;
-  about 6,786 posts in total), plus the PM Youth Chromebook Scheme entry,
+- 135 verified, in-date job posts (checked against official sources on 2026-12-13;
+  about 6,612 posts in total), plus the PM Youth Chromebook Scheme entry,
   each with title, department, total posts, testing service, last date and a
   link to the full post on the blog or the official apply portal.
 - New on 2026-12-02: PSCA Police Communication Officer (294),
@@ -26,6 +26,14 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
   Panjgur (20); removed expired: Dolphin Force (790), ASF (1,036), NADRA
   (13 categories), PAA Director HR (1), BFSA Quetta (47), KSEW DGM (2),
   Daanish Schools MD (1).
+- New on 2026-12-13 (catch-up sweep, 62 jobs added): University of Sargodha
+  teaching (142), NSICT&R Lahore (125), BPSC Advertisement No. 10/2026 (102),
+  COMSATS University (71), Punjab Kisan Bank (67), SPSC Advertisement
+  No. 09/2026 (62), SPSC Assistant Engineers Advertisement No. 10/2026 (39),
+  BASIP (34), PHSA via ETEA (32), PECTAA Lahore (30), SICHN centres in Sindh,
+  NICVD Karachi (6); removed 40 expired entries (deadlines 7–13 Dec 2026,
+  incl. PPSC Advertisement No. 13/2026 (225), PIMS Islamabad (183),
+  BPSC Advertisement No. 05/2026 (150), Supreme Court 32-post ad).
 - Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
   The FPSC filter now shows the FPSC 230-post advertisement (deadline 14 Dec 2026).
   Two posts (CM Punjab consultants, Daanish Schools MD) have no testing
