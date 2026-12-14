@@ -1,6 +1,6 @@
 // Pakistan Jobs Alert – job data.
 // Source: the live Blogger blog https://pakistanjobsalert7.blogspot.com/
-// Verified 2026-12-13. Only published, in-date jobs are listed here.
+// Verified 2026-12-14. Only published, in-date jobs are listed here.
 // To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
 // If no last date is announced yet, use deadline: "Not announced" (shown as-is, no countdown).
 const JOBS = [
@@ -527,6 +527,15 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/dg-khan-medical-college-jobs-2026-5.html"
   },
   {
+    title: "Bank of Punjab Jobs 2026 – Relationship Officer Posts, Last Date 18 Dec 2026",
+    org: "The Bank of Punjab",
+    posts: "Multiple posts",
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-18",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/bank-of-punjab-jobs-2026-relationship.html"
+  },
+  {
     title: "Punjab Information Technology Board Jobs 2026 – 31 Positions",
     org: "Punjab Information Technology Board (PITB), Government of Punjab",
     posts: "31 positions",
@@ -597,6 +606,15 @@ const JOBS = [
     location: "Sukkur, Sindh",
     deadline: "2026-12-19",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/provincial-highway-circle-sukkur-jobs.html"
+  },
+  {
+    title: "Minority Affairs Department Sindh Jobs 2026 – 6 Junior Clerk Posts, Last Date 19 Dec 2026",
+    org: "Directorate of Minority Affairs, Government of Sindh",
+    posts: 6,
+    service: "Government",
+    location: "Karachi, Hyderabad, Larkana",
+    deadline: "2026-12-19",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/minority-affairs-department-sindh-jobs.html"
   },
   {
     title: "FBR Customs Balochistan Quota Jobs 2026 – 57 Posts via National Job Portal",
@@ -1056,6 +1074,15 @@ const JOBS = [
     location: "Qambar, Sindh",
     deadline: "2026-12-26",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-qambar-jobs-2026-doctor-staff.html"
+  },
+  {
+    title: "SICHN Karachi Jobs 2026 – Doctor & Staff Posts, Last Date 26 Dec 2026",
+    org: "Sindh Institute of Child Health & Neonatology (SICHN), Government of Sindh",
+    posts: "Multiple posts",
+    service: "Government",
+    location: "Karachi",
+    deadline: "2026-12-26",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-karachi-jobs-2026-doctor-staff.html"
   },
   {
     title: "Ministry of Defence Jobs 2026 – Deputy Chief of Protocol, Last Date 27 Dec 2026",
