@@ -1,6 +1,6 @@
 // Pakistan Jobs Alert – job data.
 // Source: the live Blogger blog https://pakistanjobsalert7.blogspot.com/
-// Verified 2026-12-14. Only published, in-date jobs are listed here.
+// Verified 2026-12-15. Only published, in-date jobs are listed here.
 // To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
 // If no last date is announced yet, use deadline: "Not announced" (shown as-is, no countdown).
 const JOBS = [
@@ -12,105 +12,6 @@ const JOBS = [
     location: "Sindh",
     deadline: "Not announced",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"
-  },
-  {
-    title: "CPPA-G Jobs 2026 – Deputy Manager & Assistant Manager IT Posts via OTS",
-    org: "Central Power Purchasing Agency (Guarantee) Limited (CPPA-G)",
-    posts: 2,
-    service: "OTS",
-    location: "Islamabad",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/11/cppa-g-jobs-2026-deputy-manager.html"
-  },
-  {
-    title: "MOIB NIMAR Jobs 2026 – 4 IT & Technical Posts via NTS",
-    org: "Ministry of Information & Broadcasting – Digital Communication Department (Project NIMAR)",
-    posts: 4,
-    service: "NTS",
-    location: "Islamabad",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/11/moib-nimar-jobs-2026-4-it-technical.html"
-  },
-  {
-    title: "SPSC Consolidated Advertisement No. 07/2026 – 67 Posts, BS-16 to BS-19",
-    org: "Sindh Public Service Commission (SPSC)",
-    posts: 67,
-    service: "SPSC",
-    location: "Sindh",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/11/spsc-consolidated-advertisement-no.html"
-  },
-  {
-    title: "FPSC Jobs 2026 – Consolidated Advertisement No. 4A/2026 & 4B/2026, 230 Posts",
-    org: "Federal Public Service Commission (FPSC)",
-    posts: 230,
-    service: "FPSC",
-    location: "Pakistan",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fpsc-jobs-2026-consolidated.html"
-  },
-  {
-    title: "Punjab Safe Cities Authority (PSCA) Jobs 2026 – 68 Posts, 77 Seats",
-    org: "Punjab Safe Cities Authority (PSCA)",
-    posts: "68 posts, 77 seats",
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-safe-cities-authority-psca-jobs.html"
-  },
-  {
-    title: "Sindh IT Company Jobs 2026 – Chief Operating Officer, 1 Post",
-    org: "Sindh IT Company (Private) Limited, Government of Sindh",
-    posts: 1,
-    service: "Government",
-    location: "Karachi, Sindh",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-it-company-coo-job-2026-last-date.html"
-  },
-  {
-    title: "SNGPL Jobs 2026 – Managing Director / CEO, 1 Post",
-    org: "Sui Northern Gas Pipelines Limited (SNGPL)",
-    posts: 1,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sngpl-managing-director-ceo-job-2026.html"
-  },
-  {
-    title: "Election Commission of Pakistan KP Jobs 2026 – 53 Posts",
-    org: "Office of the Provincial Election Commissioner, Khyber Pakhtunkhwa (ECP)",
-    posts: 53,
-    service: "Government",
-    location: "Khyber Pakhtunkhwa",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/election-commission-of-pakistan-kp-jobs.html"
-  },
-  {
-    title: "National Defence University Jobs 2026 – 11 Posts, Last Date 14 Dec 2026",
-    org: "National Defence University, Islamabad",
-    posts: 11,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-defence-university-jobs-2026.html"
-  },
-  {
-    title: "Punjab Kisan Bank Jobs 2026 – 67 Posts, Last Date 14 Dec 2026",
-    org: "Punjab Kisan Bank Limited",
-    posts: 67,
-    service: "Government",
-    location: "Punjab",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-kisan-bank-jobs-2026-67-posts.html"
-  },
-  {
-    title: "Frequency Allocation Board Jobs 2026 – 2 Technician Posts, Last Date 14 Dec 2026",
-    org: "Frequency Allocation Board (FAB), Islamabad",
-    posts: 2,
-    service: "National Job Portal",
-    location: "Islamabad",
-    deadline: "2026-12-14",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/frequency-allocation-board-jobs-2026-2.html"
   },
   {
     title: "Open Testing Service (OTS) Jobs 2026 – Test Centre Staff Opportunities, 6 Categories",
@@ -356,6 +257,15 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-skills-development-fund-jobs_01571947509.html"
   },
   {
+    title: "Election Commission of Pakistan Sindh Jobs 2026 – 51 Posts",
+    org: "Office of the Provincial Election Commissioner, Sindh (ECP)",
+    posts: 51,
+    service: "Government",
+    location: "Sindh",
+    deadline: "2026-12-17",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/election-commission-sindh-jobs-2026-51.html"
+  },
+  {
     title: "QATPL Jobs 2026 – Management Trainee Officer (MTO), 4 Posts via NTS",
     org: "Quaid-e-Azam Thermal Power (Pvt) Ltd (QATPL)",
     posts: 4,
@@ -381,15 +291,6 @@ const JOBS = [
     location: "Punjab",
     deadline: "2026-12-18",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/berc-senior-jobs-2026-26-posts.html"
-  },
-  {
-    title: "Election Commission of Pakistan Sindh Jobs 2026 – 51 Posts",
-    org: "Office of the Provincial Election Commissioner, Sindh (ECP)",
-    posts: 51,
-    service: "Government",
-    location: "Sindh",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/election-commission-sindh-jobs-2026-51.html"
   },
   {
     title: "NAVTTC Jobs 2026 – 2 Short-Term Consultant Posts",
@@ -869,6 +770,15 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-wildlife-department-jobs-2026-3.html"
   },
   {
+    title: "First Women Bank Jobs 2026 – 4 Posts Karachi, Last Date 22 Dec 2026",
+    org: "First Women Bank Ltd",
+    posts: 4,
+    service: "Government",
+    location: "Karachi",
+    deadline: "2026-12-22",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/first-women-bank-jobs-2026-4-posts.html"
+  },
+  {
     title: "Quaid-e-Azam Medical College Bahawalpur Jobs 2026 – 10 Teaching Faculty Posts",
     org: "Quaid-e-Azam Medical College & Allied Institutions, Bahawalpur",
     posts: 10,
@@ -1022,6 +932,24 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/finance-division-jobs-2026-director.html"
   },
   {
+    title: "National Bank of Pakistan Jobs 2026 – Officer Posts, Last Date 25 Dec 2026",
+    org: "National Bank of Pakistan",
+    posts: "Multiple posts",
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-25",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-bank-of-pakistan-jobs-2026_02133861677.html"
+  },
+  {
+    title: "Meezan Bank Karachi Jobs 2026 – Manager Complaints, Last Date 25 Dec 2026",
+    org: "Meezan Bank",
+    posts: 1,
+    service: "Private",
+    location: "Karachi",
+    deadline: "2026-12-25",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/meezan-bank-karachi-jobs-2026-manager.html"
+  },
+  {
     title: "COMSATS University Jobs 2026 – 71 Posts, Last Date 26 Dec 2026",
     org: "COMSATS University Islamabad",
     posts: 71,
@@ -1085,6 +1013,24 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-karachi-jobs-2026-doctor-staff.html"
   },
   {
+    title: "Bank of Punjab Jobs 2026 – 3 Software Posts, Last Date 26 Dec 2026",
+    org: "Bank of Punjab",
+    posts: 3,
+    service: "Government",
+    location: "Lahore",
+    deadline: "2026-12-26",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/bank-of-punjab-jobs-2026-3-software.html"
+  },
+  {
+    title: "MSF Karachi Jobs 2026 – Mental Health Supervisor, Last Date 26 Dec 2026",
+    org: "MSF Belgium",
+    posts: 1,
+    service: "NGO",
+    location: "Karachi",
+    deadline: "2026-12-26",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/msf-karachi-jobs-2026-mental-health.html"
+  },
+  {
     title: "Ministry of Defence Jobs 2026 – Deputy Chief of Protocol, Last Date 27 Dec 2026",
     org: "Ministry of Defence, Rawalpindi",
     posts: 1,
@@ -1101,6 +1047,24 @@ const JOBS = [
     location: "Islamabad",
     deadline: "2026-12-27",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-forensics-agency-jobs-2026-15.html"
+  },
+  {
+    title: "IBA Karachi Jobs 2026 – 2 Assistant Manager Posts, Last Date 27 Dec 2026",
+    org: "Institute of Business Administration (IBA) Karachi",
+    posts: 2,
+    service: "Government",
+    location: "Karachi",
+    deadline: "2026-12-27",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/iba-karachi-jobs-2026-2-assistant.html"
+  },
+  {
+    title: "ZTBL Jobs 2026 – 3 IT Posts, Last Date 27 Dec 2026",
+    org: "Zarai Taraqiati Bank Limited (ZTBL)",
+    posts: 3,
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2026-12-27",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ztbl-jobs-2026-3-it-posts-last-date-27.html"
   },
   {
     title: "SPSC Jobs 2026 – 62 Posts, Advertisement No. 09/2026, Last Date 28 Dec 2026",
@@ -1130,6 +1094,60 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/provincial-health-services-academy-phsa.html"
   },
   {
+    title: "STDC Karachi Jobs 2026 – Managing Director, Last Date 28 Dec 2026",
+    org: "Sindh Tourism Development Corporation (STDC)",
+    posts: 1,
+    service: "Government",
+    location: "Karachi",
+    deadline: "2026-12-28",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/stdc-karachi-jobs-2026-managing.html"
+  },
+  {
+    title: "Ministry of Planning Jobs 2026 – 4 Posts, Last Date 28 Dec 2026",
+    org: "Ministry of Planning, Development & Special Initiatives",
+    posts: 4,
+    service: "Government",
+    location: "Islamabad",
+    deadline: "2026-12-28",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ministry-of-planning-jobs-2026-4-posts.html"
+  },
+  {
+    title: "PTA Jobs 2026 – Senior Assistant, Last Date 28 Dec 2026",
+    org: "Pakistan Telecommunication Authority (PTA)",
+    posts: 1,
+    service: "Government",
+    location: "Islamabad",
+    deadline: "2026-12-28",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pta-jobs-2026-senior-assistant-last.html"
+  },
+  {
+    title: "603 Base Workshop EME Jobs 2026 – 19 Posts, Last Date 28 Dec 2026",
+    org: "603 Base Workshop EME, Lahore Cantt",
+    posts: 19,
+    service: "Government",
+    location: "Lahore",
+    deadline: "2026-12-28",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/603-base-workshop-eme-jobs-2026-19.html"
+  },
+  {
+    title: "Unique Group Hyderabad Jobs 2026 – 4 Finance Manager Posts, Apply Immediately",
+    org: "Unique Group of Industries",
+    posts: 4,
+    service: "Private",
+    location: "Hyderabad, Sindh",
+    deadline: "2026-12-28",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/unique-group-hyderabad-jobs-2026-4.html"
+  },
+  {
+    title: "SICHN Sujawal Jobs 2026 – Doctor & Staff Posts, Last Date 29 Dec 2026",
+    org: "Sindh Institute of Child Health & Neonatology (SICHN)",
+    posts: "Multiple posts",
+    service: "Government",
+    location: "Sujawal, Sindh",
+    deadline: "2026-12-29",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-sujawal-jobs-2026-doctor-staff.html"
+  },
+  {
     title: "Punjab Health Department Jobs 2026 – Community Health Inspector, Last Date 30 Dec 2026",
     org: "Punjab Health & Population Department, Maryam Nawaz Community Health Services",
     posts: "Multiple posts",
@@ -1146,6 +1164,24 @@ const JOBS = [
     location: "Peshawar / Bannu, KP",
     deadline: "2026-12-30",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/anti-corruption-courts-kp-jobs-2026-4.html"
+  },
+  {
+    title: "Pakistan Digital Authority Jobs 2026 – Consultant, Last Date 30 Dec 2026",
+    org: "Pakistan Digital Authority",
+    posts: 1,
+    service: "Government",
+    location: "Islamabad",
+    deadline: "2026-12-30",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-digital-authority-jobs-2026.html"
+  },
+  {
+    title: "Legal Aid Society Jobs 2026 – 7 Community Mobilization Officer Posts, Last Date 30 Dec 2026",
+    org: "Legal Aid Society",
+    posts: 7,
+    service: "NGO",
+    location: "Sindh",
+    deadline: "2026-12-30",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/legal-aid-society-jobs-2026-7-community.html"
   },
   {
     title: "Punjab Agriculture Department AARI Jobs 2026 – 25 Posts, Last Date 31 Dec 2026",
@@ -1202,6 +1238,24 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/spsc-jobs-2026-39-assistant-engineer.html"
   },
   {
+    title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
+    org: "Public Health Engineering Division Sanghar, Sindh",
+    posts: 13,
+    service: "Government",
+    location: "Sanghar, Sindh",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sanghar-jobs-2026-13-posts-last.html"
+  },
+  {
+    title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
+    org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
+    posts: 39,
+    service: "Government",
+    location: "Abbottabad",
+    deadline: "2027-01-01",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ayub-college-of-dentistry-jobs-2026-39.html"
+  },
+  {
     title: "District and Sessions Judge Kohistan Lower Jobs 2026 – 3 Posts, Last Date 5 Jan 2027",
     org: "District & Sessions Judge Kohistan Lower, Pattan",
     posts: 3,
@@ -1238,6 +1292,15 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-sessions-judge-tank-jobs-2026.html"
   },
   {
+    title: "Sindh PHED Jobs 2026 – 17 Research Assistant Posts, Last Date 11 Jan 2027",
+    org: "Public Health Engineering & Rural Development Department, Sindh",
+    posts: 17,
+    service: "STS",
+    location: "Sindh",
+    deadline: "2027-01-11",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-phed-jobs-2026-17-research.html"
+  },
+  {
     title: "BPSC Jobs 2026 – 102 Posts, Advertisement No. 10/2026, Last Date 12 Jan 2027",
     org: "Balochistan Public Service Commission (BPSC)",
     posts: 102,
@@ -1247,6 +1310,33 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/bpsc-jobs-2026-102-posts-advertisement.html"
   },
   {
+    title: "Pakistan Army Female Doctor Captain Jobs 2026 – Last Date 13 Jan 2027",
+    org: "Pakistan Army, Army Medical Corps",
+    posts: "Multiple posts",
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2027-01-13",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-army-female-doctor-captain.html"
+  },
+  {
+    title: "Sumitomo Corporation Karachi Jobs 2026 – Business Executive, Last Date 15 Jan 2027",
+    org: "Sumitomo Corporation",
+    posts: 1,
+    service: "Private",
+    location: "Karachi",
+    deadline: "2027-01-15",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sumitomo-corporation-karachi-jobs-2026.html"
+  },
+  {
+    title: "SGS Pakistan Karachi Jobs 2026 – Inspection Engineer, Last Date 15 Jan 2027",
+    org: "SGS Pakistan",
+    posts: 1,
+    service: "Private",
+    location: "Karachi",
+    deadline: "2027-01-15",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sgs-pakistan-karachi-jobs-2026.html"
+  },
+  {
     title: "District and Sessions Court Kharan Jobs 2026 – 11 Posts, Last Date 16 Jan 2027",
     org: "Office of the District and Sessions Judge, Kharan, Balochistan",
     posts: 11,
@@ -1254,8 +1344,16 @@ const JOBS = [
     location: "Kharan",
     deadline: "2027-01-16",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-court-kharan-jobs.html"
-  }
-
+  },
+  {
+    title: "Pakistan Army Technical Cadet Course 2026 – Registration Last Date 31 Jan 2027",
+    org: "Pakistan Army",
+    posts: "Multiple posts",
+    service: "Government",
+    location: "Pakistan",
+    deadline: "2027-01-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-army-technical-cadet-course.html"
+  },
 ];
 
 const jobsEl = document.querySelector(".jobs");
