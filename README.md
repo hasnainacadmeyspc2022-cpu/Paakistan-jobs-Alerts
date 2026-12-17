@@ -8,8 +8,8 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
 
 ## What is on the site
 
-- 149 verified, in-date job posts (checked against official sources on 2026-12-15;
-  about 6,181 posts in total), plus the PM Youth Chromebook Scheme entry,
+- 126 verified, in-date job posts (checked against official sources on 2026-12-17;
+  about 4,190 posts in total), plus the PM Youth Chromebook Scheme entry,
   each with title, department, total posts, testing service, last date and a
   link to the full post on the blog or the official apply portal.
 - New on 2026-12-02: PSCA Police Communication Officer (294),
@@ -41,6 +41,8 @@ jobs in Pakistan via NTS, OTS, PPSC, SPSC, STS and FPSC.
   First Women Bank (4), NBP officers, Ayub College of Dentistry (39), Army Technical
   Cadet Course, Legal Aid Society (7), Meezan Bank and MSF Karachi. 11 jobs that
   closed 14 Dec removed; ECP Sindh 51 last date corrected to 17 Dec 2026.
+- 2026-12-17: 23 jobs that closed 15-16 Dec removed (incl. STS Agriculture Field
+  Assistant 635, FDE Visiting Faculty 464, PSCA 294). No new jobs added today.
 - Search box and category filters (All / NTS / OTS / PPSC / SPSC / STS / FPSC).
   The FPSC filter now shows the FPSC 230-post advertisement (deadline 14 Dec 2026).
   Two posts (CM Punjab consultants, Daanish Schools MD) have no testing
