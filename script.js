@@ -1040,6 +1040,56 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sanghar-jobs-2026-13-posts-last.html"
   },
   {
+    title: "Provincial Highways Sanghar Jobs 2026 – 47 Posts, Last Date 31 Dec 2026",
+    org: "Provincial Highways Division Sanghar",
+    posts: 47,
+    service: "Government",
+    location: "Sanghar",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/provincial-highways-sanghar-jobs-2026.html",
+    image: "https://paperpk-jobs.com/wp-content/uploads/2026/12/Provincial-Highways-Division-Sanghar-Jobs-2026-Advertisement.png"
+  },
+  {
+    title: "Highways Division Sanghar Jobs 2026 – 43 Posts, Last Date 31 Dec 2026",
+    org: "Highways Division Sanghar",
+    posts: 43,
+    service: "Government",
+    location: "Sanghar",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/highways-division-sanghar-jobs-2026-43.html",
+    image: "https://res.cloudinary.com/inpkstore/image/upload/v1797444131/jobsir/job_ads/20261216_225006/2.webp"
+  },
+  {
+    title: "Civil Hospital Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
+    org: "Civil Hospital Sanghar",
+    posts: 13,
+    service: "Government",
+    location: "Sanghar",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/civil-hospital-sanghar-jobs-2026-13.html",
+    image: "https://paperjobsads.com/wp-content/uploads/2026/12/class-iv-and-staff-jobs-at-civil-hospital-sanghar-20261216-karachi-p10.jpg"
+  },
+  {
+    title: "District Health Officer Sanghar Jobs 2026 – 48 Posts, Last Date 31 Dec 2026",
+    org: "District Health Officer Sanghar",
+    posts: 48,
+    service: "Government",
+    location: "Sanghar",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-health-officer-sanghar-jobs.html",
+    image: "https://jobs92.pk/uploads/thumbs/800/ingest_20261216_992c737d38a7.jpg.webp"
+  },
+  {
+    title: "Agriculture Extension Sanghar Jobs 2026 – 5 Posts, Last Date 31 Dec 2026",
+    org: "Agriculture Extension Sanghar",
+    posts: 5,
+    service: "Government",
+    location: "Sanghar",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/agriculture-extension-sanghar-jobs-2026.html",
+    image: "https://paperjobsads.com/wp-content/uploads/2026/12/helper-naib-qasid-beldar-jobs-at-agriculture-extension-sangh-20261217-dawn-p208.jpg"
+  },
+  {
     title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
     org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
     posts: 39,
@@ -1047,6 +1097,16 @@ const JOBS = [
     location: "Abbottabad",
     deadline: "2027-01-01",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/ayub-college-of-dentistry-jobs-2026-39.html"
+  },
+  {
+    title: "Irrigation Thar Division Jobs 2026 – 74 Posts Sanghar, Last Date 1 Jan 2027",
+    org: "Irrigation Thar Division Mirpurkhas",
+    posts: 74,
+    service: "Government",
+    location: "Sanghar",
+    deadline: "2027-01-01",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/irrigation-thar-division-jobs-2026-74.html",
+    image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481600/jobsir/job_ads/20261217_092211/3.webp"
   },
   {
     title: "District and Sessions Judge Kohistan Lower Jobs 2026 – 3 Posts, Last Date 5 Jan 2027",
@@ -1185,6 +1245,7 @@ function render() {
         : `<span class="badge">${left} days left</span>`;
     return `<article class="card">
       <h2><a href="${j.url}" target="_blank" rel="noopener">${j.title}</a></h2>
+      ${j.image ? `<a href="${j.image}" target="_blank" rel="noopener"><img src="${j.image}" alt="Original advertisement" loading="lazy" style="max-width:100%;height:auto;border-radius:8px;margin:8px 0"></a>` : ""}
       <p><strong>${j.org}</strong> – ${j.location}</p>
       <div class="meta">
         <span class="badge">${j.service}</span>
