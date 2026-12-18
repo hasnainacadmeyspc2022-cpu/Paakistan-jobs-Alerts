@@ -1,8 +1,4 @@
-// Pakistan Jobs Alert – job data.
-// Source: the live Blogger blog https://pakistanjobsalert7.blogspot.com/
-// Verified 2026-12-17. Only published, in-date jobs are listed here.
-// To add a new job: copy one entry, update the fields, keep "deadline" as YYYY-MM-DD.
-// If no last date is announced yet, use deadline: "Not announced" (shown as-is, no countdown).
+// Verified 2026-12-18 (2+ sources each). Expired jobs removed; new jobs added with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
@@ -12,51 +8,6 @@ const JOBS = [
     location: "Sindh",
     deadline: "Not announced",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"
-  },
-  {
-    title: "KPPSC Advertisement No. 10/2026 – 176 Posts, BPS-15 to BPS-18",
-    org: "Khyber Pakhtunkhwa Public Service Commission (KPPSC)",
-    posts: 176,
-    service: "KPPSC",
-    location: "Khyber Pakhtunkhwa",
-    deadline: "2026-12-17",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/kppsc-advertisement-no-102026-176-posts.html"
-  },
-  {
-    title: "Khushal Khan Khattak University Karak Jobs 2026 – 20 Posts",
-    org: "Khushal Khan Khattak University, Karak",
-    posts: 20,
-    service: "Government",
-    location: "Karak, Khyber Pakhtunkhwa",
-    deadline: "2026-12-17",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/khushal-khan-khattak-university-karak.html"
-  },
-  {
-    title: "Punjab Skills Development Fund Jobs 2026 – 2 Posts, Lahore",
-    org: "Punjab Skills Development Fund (PSDF)",
-    posts: 2,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-17",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-skills-development-fund-jobs.html"
-  },
-  {
-    title: "Punjab Skills Development Fund Jobs 2026 – 2 Posts, Last Date 17 Dec 2026",
-    org: "Punjab Skills Development Fund (PSDF), Lahore",
-    posts: 2,
-    service: "Government",
-    location: "Lahore",
-    deadline: "2026-12-17",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-skills-development-fund-jobs_01571947509.html"
-  },
-  {
-    title: "Election Commission of Pakistan Sindh Jobs 2026 – 51 Posts",
-    org: "Office of the Provincial Election Commissioner, Sindh (ECP)",
-    posts: 51,
-    service: "Government",
-    location: "Sindh",
-    deadline: "2026-12-17",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/election-commission-sindh-jobs-2026-51.html"
   },
   {
     title: "QATPL Jobs 2026 – Management Trainee Officer (MTO), 4 Posts via NTS",
@@ -1089,6 +1040,8 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/agriculture-extension-sanghar-jobs-2026.html",
     image: "https://paperjobsads.com/wp-content/uploads/2026/12/helper-naib-qasid-beldar-jobs-at-agriculture-extension-sangh-20261217-dawn-p208.jpg"
   },
+  {title: "Deputy Commissioner Office Sanghar Jobs 2026 – 30 Posts, Last Date 31 Dec 2026", org: "Deputy Commissioner Office Sanghar", posts: 30, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-commissioner-office-sanghar-jobs.html", image: "https://jobs92.pk/uploads/ingest_20261218_0f1715ec271d.png"},
+  {title: "PHED Shaheed Benazirabad Jobs 2026 – 21 Posts, Last Date 31 Dec 2026", org: "Public Health Engineering Division Shaheed Benazirabad", posts: 21, service: "Government", location: "Shaheed Benazirabad", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shaheed-benazirabad-jobs-2026-21.html", image: "https://jobs92.pk/uploads/ingest_20261217_10b71a764064.jpg"},
   {
     title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
     org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
@@ -1171,6 +1124,7 @@ const JOBS = [
     deadline: "2027-01-13",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-army-female-doctor-captain.html"
   },
+  {title: "PHED Larkana Jobs 2026 – 22 Posts, Last Date 14 Jan 2027", org: "Public Health Engineering Division Larkana", posts: 22, service: "Government", location: "Larkana", deadline: "2027-01-14", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-larkana-jobs-2026-22-posts-last.html", image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481603/jobsir/job_ads/20261217_092211/5.webp"},
   {
     title: "Sumitomo Corporation Karachi Jobs 2026 – Business Executive, Last Date 15 Jan 2027",
     org: "Sumitomo Corporation",
@@ -1206,7 +1160,7 @@ const JOBS = [
     location: "Pakistan",
     deadline: "2027-01-31",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-army-technical-cadet-course.html"
-  },
+  }
 ];
 
 const jobsEl = document.querySelector(".jobs");
