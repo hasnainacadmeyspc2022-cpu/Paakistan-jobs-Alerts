@@ -4,6 +4,7 @@ const JOBS = [
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000,
+  {title: "Mithrao Division Mirpurkhas Jobs 2026 – 13 Posts Sanghar, Apply Within 15 Days", org: "Executive Engineer Mithrao Division Mirpurkhas, Irrigation Department", posts: 13, service: "Government", location: "Sanghar", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/mithrao-division-mirpurkhas-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHP9MRcCXS1mXikdpFWFEznXcCEBjwS0nFtnuhPqBzJk7IHJm5cFOdlVy9eQ4J-oQt-RyN51dpAlPZU1pV0WDURJzZYoLqwvyqFi4V0C6fDF3oPhiGwJafDnql6hxDoBHXfMVzqPBSI8SWynUSa3j89yuGf7TOChu0vr016o5_Wv83vQluy_0xOVTx-Mg/s1600/mithrao-13.jpg"},
     service: "Government",
     location: "Sindh",
     deadline: "Not announced",
@@ -982,7 +983,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/spsc-jobs-2026-39-assistant-engineer.html"
   },
   {
-    title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
+    title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiohuI0LzkDq7aG-_Zv_KKdo7gLJBnd_Eq_WAdyxEME14pvxoNiwQa5SEJ9CSQuIhUZ-t0Yz1IuiAizHNoP4HheSPtE4TaT8sAUJWnDLEMt36ZkHKdrYLcD4dXG_kxn4pwfCgK41xd4hcUq7OKaPEePFRhMq7hoyNugaY41JIyvs7Xu9Xg2G9757bdra4/s1600/phed-sanghar-13.jpg"},
     org: "Public Health Engineering Division Sanghar, Sindh",
     posts: 13,
     service: "Government",
