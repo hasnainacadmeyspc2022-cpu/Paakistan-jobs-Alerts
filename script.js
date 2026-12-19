@@ -1,186 +1,10 @@
-// Verified 2026-12-18 (2+ sources each). Expired jobs removed; new jobs added with original ad images.
+// Verified 2026-12-19 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000,
   {title: "Mithrao Division Mirpurkhas Jobs 2026 – 13 Posts Sanghar, Apply Within 15 Days", org: "Executive Engineer Mithrao Division Mirpurkhas, Irrigation Department", posts: 13, service: "Government", location: "Sanghar", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/mithrao-division-mirpurkhas-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHP9MRcCXS1mXikdpFWFEznXcCEBjwS0nFtnuhPqBzJk7IHJm5cFOdlVy9eQ4J-oQt-RyN51dpAlPZU1pV0WDURJzZYoLqwvyqFi4V0C6fDF3oPhiGwJafDnql6hxDoBHXfMVzqPBSI8SWynUSa3j89yuGf7TOChu0vr016o5_Wv83vQluy_0xOVTx-Mg/s1600/mithrao-13.jpg"},
-    service: "Government",
-    location: "Sindh",
-    deadline: "Not announced",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"
-  },
-  {
-    title: "QATPL Jobs 2026 – Management Trainee Officer (MTO), 4 Posts via NTS",
-    org: "Quaid-e-Azam Thermal Power (Pvt) Ltd (QATPL)",
-    posts: 4,
-    service: "NTS",
-    location: "Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/qatpl-jobs-2026-management-trainee.html"
-  },
-  {
-    title: "BERC Punjab Jobs 2026 – 23 Posts via NTS (Biomedical Equipment Resource Centre)",
-    org: "Health & Population Department, Government of Punjab",
-    posts: 23,
-    service: "NTS",
-    location: "Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/berc-punjab-jobs-2026-23-posts-via-nts.html"
-  },
-  {
-    title: "BERC Senior Jobs 2026 – 26 Posts, Principal & District Clinical Engineer",
-    org: "Health & Population Department, Government of Punjab",
-    posts: 26,
-    service: "Government",
-    location: "Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/berc-senior-jobs-2026-26-posts.html"
-  },
-  {
-    title: "NAVTTC Jobs 2026 – 2 Short-Term Consultant Posts",
-    org: "National Vocational & Technical Training Commission (NAVTTC)",
-    posts: 2,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/navttc-consultant-jobs-2026-2-posts.html"
-  },
-  {
-    title: "NAVTTC Jobs 2026 – Director General BS-20 on Deputation, 1 Post",
-    org: "National Vocational & Technical Training Commission (NAVTTC)",
-    posts: 1,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/navttc-director-general-job-2026.html"
-  },
-  {
-    title: "Punjab Social Protection Authority Jobs 2026 – 27 Posts",
-    org: "Punjab Social Protection Authority (PSPA), Government of Punjab",
-    posts: 27,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-social-protection-authority-jobs.html"
-  },
-  {
-    title: "Directorate General of Archaeology Punjab Jobs 2026 – 31 Daily-Wage Posts",
-    org: "Directorate General of Archaeology, Tourism Department, Government of Punjab",
-    posts: 31,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/directorate-general-of-archaeology.html"
-  },
-  {
-    title: "Balochistan Revenue Authority Jobs 2026 – Member Operations-II, 1 Post",
-    org: "Balochistan Revenue Authority (BRA), Quetta",
-    posts: 1,
-    service: "Government",
-    location: "Quetta, Balochistan",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/balochistan-revenue-authority-member.html"
-  },
-  {
-    title: "Skills Development & Entrepreneurship Department Punjab Jobs 2026 – Admin Officer, 1 Post",
-    org: "Skills Development & Entrepreneurship Department, Government of Punjab (PIU, Improving Workforce Readiness in Punjab Project)",
-    posts: 1,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/skills-development-entrepreneurship.html"
-  },
-  {
-    title: "Ministry of Planning Development & Special Initiatives Jobs 2026 – 13 Posts",
-    org: "Ministry of Planning, Development & Special Initiatives",
-    posts: 13,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ministry-of-planning-jobs-2026-13-posts.html"
-  },
-  {
-    title: "Benazir Bhutto Shaheed University Lyari Jobs 2026 – 4 Teaching & Admin Posts",
-    org: "Benazir Bhutto Shaheed University Lyari, Karachi",
-    posts: 4,
-    service: "Government",
-    location: "Karachi, Sindh",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/benazir-bhutto-shaheed-university-lyari.html"
-  },
-  {
-    title: "Deputy Commissioner Sukkur Jobs 2026 – 53 Posts, BPS-01 to BPS-04",
-    org: "Office of the Deputy Commissioner/Collector, Sukkur, Government of Sindh",
-    posts: 53,
-    service: "Government",
-    location: "Sukkur, Sindh",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-commissioner-sukkur-jobs-2026-53.html"
-  },
-  {
-    title: "District Council Panjgur Jobs 2026 – 20 Posts, Last Date 18 Dec 2026",
-    org: "District Council Panjgur, Balochistan",
-    posts: 20,
-    service: "Government",
-    location: "Panjgur",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-council-panjgur-jobs-2026-20.html"
-  },
-  {
-    title: "National Bank of Pakistan Jobs 2026 – Unit Head Counterpart Support, 1 Post, Last Date 18 Dec 2026",
-    org: "National Bank of Pakistan",
-    posts: 1,
-    service: "Government",
-    location: "Pakistan",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-bank-of-pakistan-jobs-2026.html"
-  },
-  {
-    title: "Frontier Corps South KP Jobs 2026 – GD Sepoy, Last Date 18 Dec 2026",
-    org: "Frontier Corps (South), Khyber Pakhtunkhwa",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Dera Ismail Khan, KP",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/frontier-corps-south-kp-jobs-2026-gd.html"
-  },
-  {
-    title: "Irrigation Department Sindh Sukkur Jobs 2026 – 11 Posts, Last Date 18 Dec 2026",
-    org: "Irrigation Department Sindh, Desert Pat Feeder Circle Sukkur",
-    posts: 11,
-    service: "Sindh Job Portal",
-    location: "Sukkur, Sindh",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/irrigation-department-sindh-sukkur-jobs.html"
-  },
-  {
-    title: "National Bank of Pakistan Jobs 2026 – Head of Strategy / COO, Last Date 18 Dec 2026",
-    org: "National Bank of Pakistan (NBP), Karachi",
-    posts: 1,
-    service: "Government",
-    location: "Karachi, Sindh",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-bank-of-pakistan-jobs-2026_01911194343.html"
-  },
-  {
-    title: "D.G. Khan Medical College Jobs 2026 – 5 Associate Professor Posts, Last Date 18 Dec 2026",
-    org: "D.G. Khan Medical College, Dera Ghazi Khan",
-    posts: 5,
-    service: "Government",
-    location: "Dera Ghazi Khan, Punjab",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/dg-khan-medical-college-jobs-2026-5.html"
-  },
-  {
-    title: "Bank of Punjab Jobs 2026 – Relationship Officer Posts, Last Date 18 Dec 2026",
-    org: "The Bank of Punjab",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Pakistan",
-    deadline: "2026-12-18",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/bank-of-punjab-jobs-2026-relationship.html"
-  },
   {
     title: "Punjab Information Technology Board Jobs 2026 – 31 Positions",
     org: "Punjab Information Technology Board (PITB), Government of Punjab",
@@ -928,6 +752,7 @@ const JOBS = [
     deadline: "2026-12-30",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/legal-aid-society-jobs-2026-7-community.html"
   },
+  {title: "PHED Shikarpur Jobs 2026 – 74 Posts, Last Date 30 Dec 2026", org: "Public Health Engineering Division Shikarpur", posts: 74, service: "Government", location: "Shikarpur", deadline: "2026-12-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shikarpur-jobs-2026-74-posts-last.html", image: "https://asami.pk/ads/phed-division-shikarpur-bps-1-4-jobs-2026.webp"},
   {
     title: "Punjab Agriculture Department AARI Jobs 2026 – 25 Posts, Last Date 31 Dec 2026",
     org: "Government of Punjab, Agriculture Department (Ayub Agricultural Research Institute, Faisalabad)",
@@ -981,15 +806,6 @@ const JOBS = [
     location: "Sindh",
     deadline: "2026-12-31",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/spsc-jobs-2026-39-assistant-engineer.html"
-  },
-  {
-    title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiohuI0LzkDq7aG-_Zv_KKdo7gLJBnd_Eq_WAdyxEME14pvxoNiwQa5SEJ9CSQuIhUZ-t0Yz1IuiAizHNoP4HheSPtE4TaT8sAUJWnDLEMt36ZkHKdrYLcD4dXG_kxn4pwfCgK41xd4hcUq7OKaPEePFRhMq7hoyNugaY41JIyvs7Xu9Xg2G9757bdra4/s1600/phed-sanghar-13.jpg"},
-    org: "Public Health Engineering Division Sanghar, Sindh",
-    posts: 13,
-    service: "Government",
-    location: "Sanghar, Sindh",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sanghar-jobs-2026-13-posts-last.html"
   },
   {
     title: "Provincial Highways Sanghar Jobs 2026 – 47 Posts, Last Date 31 Dec 2026",
@@ -1089,6 +905,7 @@ const JOBS = [
     deadline: "2027-01-06",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/frontier-corps-balochistan-north-jobs.html"
   },
+  {title: "Sindh Wildlife Department Jobs 2026 – 194 Posts, Last Date 7 Jan 2027", org: "Sindh Wildlife Department", posts: 194, service: "Government", location: "Sindh", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-wildlife-department-jobs-2026-194.html", image: "https://careerinpak.com/storage/news/wildlife-ad-upload.webp"},
   {
     title: "District and Sessions Judge Tank Jobs 2026 – 7 Posts, Last Date 8 Jan 2027",
     org: "District & Sessions Judge Tank",
@@ -1153,6 +970,7 @@ const JOBS = [
     deadline: "2027-01-16",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-court-kharan-jobs.html"
   },
+  {title: "PHED Khairpur Jobs 2026 – 22 Posts, Last Date 18 Jan 2027", org: "Public Health Engineering Division-I Khairpur", posts: 22, service: "Government", location: "Khairpur", deadline: "2027-01-18", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-khairpur-jobs-2026-22-posts-last.html", image: "https://careerinpak.com/storage/news/khairpur-ad-upload.webp"},
   {
     title: "Pakistan Army Technical Cadet Course 2026 – Registration Last Date 31 Jan 2027",
     org: "Pakistan Army",
