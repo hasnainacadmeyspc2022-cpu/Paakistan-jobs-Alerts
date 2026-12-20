@@ -1,91 +1,9 @@
-// Verified 2026-12-19 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-20. Expired removed; Shahpur 51, Sindh Police 9 added; Mithrao deadline 2 Jan 2027; Chromebook entry repaired.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
-    posts: 14000,
-  {title: "Mithrao Division Mirpurkhas Jobs 2026 – 13 Posts Sanghar, Apply Within 15 Days", org: "Executive Engineer Mithrao Division Mirpurkhas, Irrigation Department", posts: 13, service: "Government", location: "Sanghar", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/mithrao-division-mirpurkhas-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHP9MRcCXS1mXikdpFWFEznXcCEBjwS0nFtnuhPqBzJk7IHJm5cFOdlVy9eQ4J-oQt-RyN51dpAlPZU1pV0WDURJzZYoLqwvyqFi4V0C6fDF3oPhiGwJafDnql6hxDoBHXfMVzqPBSI8SWynUSa3j89yuGf7TOChu0vr016o5_Wv83vQluy_0xOVTx-Mg/s1600/mithrao-13.jpg"},
-  {
-    title: "Punjab Information Technology Board Jobs 2026 – 31 Positions",
-    org: "Punjab Information Technology Board (PITB), Government of Punjab",
-    posts: "31 positions",
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-information-technology-board.html"
-  },
-  {
-    title: "District & Sessions Court Shaheed Benazirabad Jobs 2026 – 37 Posts via STS",
-    org: "Office of the District and Sessions Judge, Shaheed Benazirabad",
-    posts: 37,
-    service: "STS",
-    location: "Shaheed Benazirabad, Sindh",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-sessions-court-shaheed.html"
-  },
-  {
-    title: "District & Sessions Court Naushahro Feroze Jobs 2026 – 6 Posts",
-    org: "Office of the District & Sessions Judge, Naushahro Feroze",
-    posts: 6,
-    service: "NTS",
-    location: "Naushahro Feroze, Sindh",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-sessions-court-naushahro.html"
-  },
-  {
-    title: "Government Organization Balochistan Jobs 2026 – 13 Posts, Last Date 19 Dec 2026",
-    org: "Government Organization, Balochistan",
-    posts: 13,
-    service: "Government",
-    location: "Balochistan",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/government-organization-balochistan.html"
-  },
-  {
-    title: "Youth Affairs Department Balochistan Jobs 2026 – 5 Posts, Last Date 19 Dec 2026",
-    org: "Youth Affairs Department, Government of Balochistan",
-    posts: 5,
-    service: "Government",
-    location: "Quetta",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/youth-affairs-department-balochistan.html"
-  },
-  {
-    title: "Northern Bypass Road Loralai Jobs 2026 – 5 Posts, Last Date 19 Dec 2026",
-    org: "Project Director, Northern Bypass Road Loralai, Government of Balochistan",
-    posts: 5,
-    service: "Government",
-    location: "Loralai",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/northern-bypass-road-loralai-jobs-2026.html"
-  },
-  {
-    title: "Communications Works Department Balochistan Jobs 2026 – Deputy Project Director, 1 Post, Last Date 19 Dec 2026",
-    org: "Communications, Works, Physical Planning & Housing Department, Government of Balochistan",
-    posts: 1,
-    service: "Government",
-    location: "Loralai",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/communications-works-department.html"
-  },
-  {
-    title: "Provincial Highway Circle Sukkur Jobs 2026 – 4 Posts, Last Date 19 Dec 2026",
-    org: "Provincial Highway Circle Sukkur, Works & Services Department Sindh",
-    posts: 4,
-    service: "Government",
-    location: "Sukkur, Sindh",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/provincial-highway-circle-sukkur-jobs.html"
-  },
-  {
-    title: "Minority Affairs Department Sindh Jobs 2026 – 6 Junior Clerk Posts, Last Date 19 Dec 2026",
-    org: "Directorate of Minority Affairs, Government of Sindh",
-    posts: 6,
-    service: "Government",
-    location: "Karachi, Hyderabad, Larkana",
-    deadline: "2026-12-19",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/minority-affairs-department-sindh-jobs.html"
-  },
+    posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
   {
     title: "FBR Customs Balochistan Quota Jobs 2026 – 57 Posts via National Job Portal",
     org: "Federal Board of Revenue (FBR), Pakistan Customs",
@@ -599,6 +517,7 @@ const JOBS = [
     deadline: "2026-12-26",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/msf-karachi-jobs-2026-mental-health.html"
   },
+  {title: "Sindh Police Security Unit Karachi Jobs 2026 – 9 Posts, Last Date 26 Dec 2026", org: "Sindh Police Security Unit, South Zone Karachi", posts: 9, service: "Government", location: "Karachi", deadline: "2026-12-26", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-police-security-unit-karachi-jobs.html", image: "https://pakjobalert.pk/wp-content/uploads/2026/12/Sindh-Police-Security-Unit-Jobs-Advertisement-840x1024.jpg"},
   {
     title: "Ministry of Defence Jobs 2026 – Deputy Chief of Protocol, Last Date 27 Dec 2026",
     org: "Ministry of Defence, Rawalpindi",
@@ -878,6 +797,8 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/irrigation-thar-division-jobs-2026-74.html",
     image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481600/jobsir/job_ads/20261217_092211/3.webp"
   },
+  {title: "Mithrao Division Mirpurkhas Jobs 2026 – 13 Posts Sanghar, Last Date 2 Jan 2027", org: "Executive Engineer Mithrao Division Mirpurkhas, Irrigation Department", posts: 13, service: "Government", location: "Sanghar", deadline: "2027-01-02", url: "https://pakistanjobsalert7.blogspot.com/2026/12/mithrao-division-mirpurkhas-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHP9MRcCXS1mXikdpFWFEznXcCEBjwS0nFtnuhPqBzJk7IHJm5cFOdlVy9eQ4J-oQt-RyN51dpAlPZU1pV0WDURJzZYoLqwvyqFi4V0C6fDF3oPhiGwJafDnql6hxDoBHXfMVzqPBSI8SWynUSa3j89yuGf7TOChu0vr016o5_Wv83vQluy_0xOVTx-Mg/s1600/mithrao-13.jpg"},
+  {title: "Town Committee Shahpur Chakar Jobs 2026 – 51 Posts, Last Date 4 Jan 2027", org: "Town Committee Shahpur Chakar, District Sanghar", posts: 51, service: "Government", location: "Shahpur Chakar, Sanghar", deadline: "2027-01-04", url: "https://pakistanjobsalert7.blogspot.com/2026/12/town-committee-shahpur-chakar-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKkSXvpKUNhXsuS2bRHBUQ4nVNjF397LWdIvxyTZoMvbayGEhBdDQo3ORFrw6ne-IuGyNMfvejbRkEuDjuV9kB4cd82rdXGoKl6ungZdtD_KkD1MNdCNUxvZ5gozc0dw2zEvnfSK1Bd1KrKTq7K_FmjBhXJefEpwEoOGjeaVUfTzJ5TSGzOeCdxLnIrlk/s1600/poster1-1pm-shahpur-chakar-51.jpg"},
   {
     title: "District and Sessions Judge Kohistan Lower Jobs 2026 – 3 Posts, Last Date 5 Jan 2027",
     org: "District & Sessions Judge Kohistan Lower, Pattan",
