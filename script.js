@@ -1,81 +1,9 @@
-// Verified 2026-12-20. Expired removed; Shahpur 51, Sindh Police 9 added; Mithrao deadline 2 Jan 2027; Chromebook entry repaired.
+// Verified 2026-12-21 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "FBR Customs Balochistan Quota Jobs 2026 – 57 Posts via National Job Portal",
-    org: "Federal Board of Revenue (FBR), Pakistan Customs",
-    posts: 57,
-    service: "Government",
-    location: "Balochistan",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fbr-customs-balochistan-quota-jobs-2026.html"
-  },
-  {
-    title: "Centre of Excellence for Autism Spectrum Disorder Jobs 2026 – 18 Posts, Last Date 20 Dec 2026",
-    org: "Centre of Excellence for Autism Spectrum Disorder (CEASDC), Ministry of Federal Education",
-    posts: 18,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/centre-of-excellence-for-autism.html"
-  },
-  {
-    title: "NEECA and PPIB Managing Director Jobs 2026 – 2 Posts, Last Date 20 Dec 2026",
-    org: "Ministry of Energy – Power Division, Government of Pakistan",
-    posts: 2,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/neeca-and-ppib-managing-director-jobs.html"
-  },
-  {
-    title: "Capital Development Authority Capital Rescue Jobs 2026 – 54 Posts, Last Date 20 Dec 2026",
-    org: "Capital Development Authority (CDA), Islamabad",
-    posts: 54,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/capital-development-authority-capital.html"
-  },
-  {
-    title: "NICVD Karachi Jobs 2026 – 6 Posts, Last Date 20 Dec 2026",
-    org: "National Institute of Cardiovascular Diseases (NICVD), Karachi",
-    posts: 6,
-    service: "Government",
-    location: "Karachi, Sindh",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/nicvd-karachi-jobs-2026-6-posts-last.html"
-  },
-  {
-    title: "ZTBL Jobs 2026 – 8 Posts, Last Date 20 Dec 2026",
-    org: "Zarai Taraqiati Bank Limited (ZTBL)",
-    posts: 8,
-    service: "Government",
-    location: "Islamabad / Karachi",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ztbl-jobs-2026-8-posts-last-date-20-dec.html"
-  },
-  {
-    title: "Haripur Forest Division Jobs 2026 – 6 Forest Guard Posts, Last Date 20 Dec 2026",
-    org: "KP Forest Department, Haripur Forest Division",
-    posts: 6,
-    service: "ETEA",
-    location: "Haripur, KP",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/forest-department-kp-jobs-2026-forest.html"
-  },
-  {
-    title: "Provincial Ombudsman Secretariat KP Jobs 2026 – Computer Operator & Junior Clerk, 4 Posts via ETEA",
-    org: "Provincial Ombudsman Secretariat, Khyber Pakhtunkhwa",
-    posts: 4,
-    service: "ETEA",
-    location: "Khyber Pakhtunkhwa",
-    deadline: "2026-12-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/provincial-ombudsman-secretariat-kp.html"
-  },
   {
     title: "PCAA Jobs 2026 – 7 Assistant Director Posts, Last Date 21 Dec 2026",
     org: "Pakistan Civil Aviation Authority (PCAA), Karachi",
@@ -826,6 +754,7 @@ const JOBS = [
     deadline: "2027-01-06",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/frontier-corps-balochistan-north-jobs.html"
   },
+  {title: "Minorities Affairs Sindh Jobs 2026 – 25 Posts, Last Date 6 Jan 2027", org: "Minorities Affairs Department Sindh", posts: 25, service: "Government", location: "Karachi", deadline: "2027-01-06", url: "https://pakistanjobsalert7.blogspot.com/2026/12/minorities-affairs-sindh-jobs-2026-25.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikRaGSCf6VCiiUI69XivGgfF65EbsPGSdjnYRTERp76mexpdZWZ8cpgKdrnVXPCJQcFKPKeLzii-z67oNASzJRi-pDl9LUk1bdFMVJXKKLSSykXNpx5EiHlkaGnlRPWTrqm95q5QJ4GG_fx0adkgZ9fvKYGhhLXTaTZEJycnav1MWi2n3nTl_2nWxw9co/s1600/90542.webp"},
   {title: "Sindh Wildlife Department Jobs 2026 – 194 Posts, Last Date 7 Jan 2027", org: "Sindh Wildlife Department", posts: 194, service: "Government", location: "Sindh", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-wildlife-department-jobs-2026-194.html", image: "https://careerinpak.com/storage/news/wildlife-ad-upload.webp"},
   {
     title: "District and Sessions Judge Tank Jobs 2026 – 7 Posts, Last Date 8 Jan 2027",
@@ -845,6 +774,7 @@ const JOBS = [
     deadline: "2027-01-11",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-phed-jobs-2026-17-research.html"
   },
+  {title: "PHED Ghotki Jobs 2026 – 26 Posts, Last Date 11 Jan 2027", org: "Public Health Engineering Division Ghotki", posts: 26, service: "Government", location: "Ghotki", deadline: "2027-01-11", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-ghotki-jobs-2026-26-posts-last.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/public-health-engineering-division-ghotki-new-jobs-2026-ad-2026-12-19.jpg"},
   {
     title: "BPSC Jobs 2026 – 102 Posts, Advertisement No. 10/2026, Last Date 12 Jan 2027",
     org: "Balochistan Public Service Commission (BPSC)",
@@ -892,6 +822,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-court-kharan-jobs.html"
   },
   {title: "PHED Khairpur Jobs 2026 – 22 Posts, Last Date 18 Jan 2027", org: "Public Health Engineering Division-I Khairpur", posts: 22, service: "Government", location: "Khairpur", deadline: "2027-01-18", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-khairpur-jobs-2026-22-posts-last.html", image: "https://careerinpak.com/storage/news/khairpur-ad-upload.webp"},
+  {title: "Planning & Development Sindh Jobs 2026 – 23 Research Associate, Last Date 22 Jan 2027", org: "Planning & Development Department Sindh", posts: 23, service: "Government", location: "Karachi", deadline: "2027-01-22", url: "https://pakistanjobsalert7.blogspot.com/2026/12/planning-development-sindh-jobs-2026-23.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/sindh-planning-development-department-jobs-2026-23-research-as-1.jpg?w=1200&ssl=1"},
   {
     title: "Pakistan Army Technical Cadet Course 2026 – Registration Last Date 31 Jan 2027",
     org: "Pakistan Army",
