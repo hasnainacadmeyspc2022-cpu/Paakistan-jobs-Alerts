@@ -1,81 +1,9 @@
-// Verified 2026-12-21 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-22 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "PCAA Jobs 2026 – 7 Assistant Director Posts, Last Date 21 Dec 2026",
-    org: "Pakistan Civil Aviation Authority (PCAA), Karachi",
-    posts: 7,
-    service: "OTS",
-    location: "Karachi, Sindh",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pcaa-jobs-2026-7-assistant-director.html"
-  },
-  {
-    title: "TEVTA Gujranwala Jobs 2026 – 16 Instructor & Lab Assistant Posts, Last Date 21 Dec 2026",
-    org: "TEVTA Government College of Technology, Gujranwala",
-    posts: 16,
-    service: "Government",
-    location: "Gujranwala, Punjab",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/tevta-gujranwala-jobs-2026-16.html"
-  },
-  {
-    title: "University of Sargodha Nursing College Jobs 2026 – 5 Faculty Posts, Last Date 21 Dec 2026",
-    org: "University of Sargodha, University Nursing College",
-    posts: 5,
-    service: "Government",
-    location: "Sargodha, Punjab",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/university-of-sargodha-nursing-college.html"
-  },
-  {
-    title: "SICHN Shahdadpur Jobs 2026 – Doctor Posts, Last Date 21 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Shahdadpur",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Shahdadpur, Sindh",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-shahdadpur-jobs-2026-doctor-posts.html"
-  },
-  {
-    title: "Pakistan WAPDA Foundation Jobs 2026 – Manager Transformer Reclamation Workshop Sukkur, 1 Post (BPS-19)",
-    org: "Pakistan WAPDA Foundation (PWF)",
-    posts: 1,
-    service: "Government",
-    location: "Sukkur, Sindh",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-wapda-foundation-jobs-2026.html"
-  },
-  {
-    title: "IESCO Jobs 2026 – Chief Supply Chain Management Officer, 1 Post",
-    org: "Islamabad Electric Supply Company (IESCO)",
-    posts: 1,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/iesco-jobs-2026-chief-supply-chain.html"
-  },
-  {
-    title: "SECP Jobs 2026 – 4 Posts, Joint Director, Additional Joint Director & Deputy Director",
-    org: "Securities and Exchange Commission of Pakistan (SECP), Islamabad",
-    posts: 4,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/secp-jobs-2026-4-posts-joint-director.html"
-  },
-  {
-    title: "Public Sector Entity Sindh Jobs 2026 – 3 Chief Posts via OTS",
-    org: "Public Sector Entity, Government of Sindh",
-    posts: 3,
-    service: "OTS",
-    location: "Sindh",
-    deadline: "2026-12-21",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/public-sector-entity-sindh-jobs-2026-3.html"
-  },
   {
     title: "Rescue 1122 Punjab Jobs 2026 – 32 Security Posts via CTS",
     org: "Emergency Services Department (Rescue 1122), Government of Punjab",
@@ -706,6 +634,7 @@ const JOBS = [
   },
   {title: "Deputy Commissioner Office Sanghar Jobs 2026 – 30 Posts, Last Date 31 Dec 2026", org: "Deputy Commissioner Office Sanghar", posts: 30, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-commissioner-office-sanghar-jobs.html", image: "https://jobs92.pk/uploads/ingest_20261218_0f1715ec271d.png"},
   {title: "PHED Shaheed Benazirabad Jobs 2026 – 21 Posts, Last Date 31 Dec 2026", org: "Public Health Engineering Division Shaheed Benazirabad", posts: 21, service: "Government", location: "Shaheed Benazirabad", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shaheed-benazirabad-jobs-2026-21.html", image: "https://jobs92.pk/uploads/ingest_20261217_10b71a764064.jpg"},
+  {title: "District Council Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026", org: "District Council Sanghar", posts: 13, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-council-sanghar-jobs-2026-13.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/district-council-sanghar-jobs-2026-13-posts-fireman-naib-qasid-1.jpg?w=1200&ssl=1"},
   {
     title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
     org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
@@ -726,6 +655,7 @@ const JOBS = [
     image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481600/jobsir/job_ads/20261217_092211/3.webp"
   },
   {title: "Mithrao Division Mirpurkhas Jobs 2026 – 13 Posts Sanghar, Last Date 2 Jan 2027", org: "Executive Engineer Mithrao Division Mirpurkhas, Irrigation Department", posts: 13, service: "Government", location: "Sanghar", deadline: "2027-01-02", url: "https://pakistanjobsalert7.blogspot.com/2026/12/mithrao-division-mirpurkhas-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHP9MRcCXS1mXikdpFWFEznXcCEBjwS0nFtnuhPqBzJk7IHJm5cFOdlVy9eQ4J-oQt-RyN51dpAlPZU1pV0WDURJzZYoLqwvyqFi4V0C6fDF3oPhiGwJafDnql6hxDoBHXfMVzqPBSI8SWynUSa3j89yuGf7TOChu0vr016o5_Wv83vQluy_0xOVTx-Mg/s1600/mithrao-13.jpg"},
+  {title: "Municipal Committee Sanghar Jobs 2026 – 77 Sanitary Worker, Last Date 2 Jan 2027", org: "Municipal Committee Sanghar", posts: 77, service: "Government", location: "Sanghar", deadline: "2027-01-02", url: "https://pakistanjobsalert7.blogspot.com/2026/12/municipal-committee-sanghar-jobs-2026.html", image: "https://careerinpak.com/storage/news/sanghar-ad-upload.webp"},
   {title: "Town Committee Shahpur Chakar Jobs 2026 – 51 Posts, Last Date 4 Jan 2027", org: "Town Committee Shahpur Chakar, District Sanghar", posts: 51, service: "Government", location: "Shahpur Chakar, Sanghar", deadline: "2027-01-04", url: "https://pakistanjobsalert7.blogspot.com/2026/12/town-committee-shahpur-chakar-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKkSXvpKUNhXsuS2bRHBUQ4nVNjF397LWdIvxyTZoMvbayGEhBdDQo3ORFrw6ne-IuGyNMfvejbRkEuDjuV9kB4cd82rdXGoKl6ungZdtD_KkD1MNdCNUxvZ5gozc0dw2zEvnfSK1Bd1KrKTq7K_FmjBhXJefEpwEoOGjeaVUfTzJ5TSGzOeCdxLnIrlk/s1600/poster1-1pm-shahpur-chakar-51.jpg"},
   {
     title: "District and Sessions Judge Kohistan Lower Jobs 2026 – 3 Posts, Last Date 5 Jan 2027",
@@ -736,6 +666,7 @@ const JOBS = [
     deadline: "2027-01-05",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-judge-kohistan.html"
   },
+  {title: "College Education Works Mirpurkhas Jobs 2026 – 8 Posts, Last Date 5 Jan 2027", org: "College Education Works Division Mirpurkhas", posts: 8, service: "Government", location: "Mirpurkhas", deadline: "2027-01-05", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-mirpurkhas-jobs.html", image: "https://tipbloghub.com/wp-content/uploads/2026/12/college-education-works-mirpurkhas-jobs-2027-advertisement.webp"},
   {
     title: "SPSC Consolidated Advertisement No. 09/2026 – 2,285 ASI Investigation Posts, Sindh Police",
     org: "Sindh Public Service Commission (SPSC) – Home Department (Sindh Police)",
