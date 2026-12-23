@@ -1,126 +1,9 @@
-// Verified 2026-12-22 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-23 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "Rescue 1122 Punjab Jobs 2026 – 32 Security Posts via CTS",
-    org: "Emergency Services Department (Rescue 1122), Government of Punjab",
-    posts: 32,
-    service: "CTS",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/rescue-1122-punjab-security-jobs-2026.html"
-  },
-  {
-    title: "District Health Officer Sukkur Jobs 2026 – 16 Categories, BPS-01 to BPS-04",
-    org: "Office of the District Health Officer, Sukkur, Health Department, Government of Sindh",
-    posts: "16 categories",
-    service: "Government",
-    location: "Sukkur, Sindh",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-health-officer-sukkur-jobs.html"
-  },
-  {
-    title: "WASA Lahore PMU Jobs 2026 – 12 Posts, Last Date 22 Dec 2026",
-    org: "Water and Sanitation Agency (WASA) Lahore, Project Management Unit",
-    posts: 12,
-    service: "Government",
-    location: "Lahore",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/wasa-lahore-pmu-jobs-2026-12-posts-last.html"
-  },
-  {
-    title: "Fazaia Postgraduate Medical Institute Jobs 2026 – FCPS-II Trainees, Last Date 22 Dec 2026",
-    org: "Fazaia Postgraduate Medical Institute, PAF Hospital Islamabad",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fazaia-postgraduate-medical-institute.html"
-  },
-  {
-    title: "District and Sessions Court Panjgur Jobs 2026 – 10 Posts, Last Date 22 Dec 2026",
-    org: "District & Sessions Court Panjgur",
-    posts: 10,
-    service: "Government",
-    location: "Panjgur, Balochistan",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-court-panjgur.html"
-  },
-  {
-    title: "Danish Schools Balochistan Jobs 2026 – 4 Specialist Posts, Last Date 22 Dec 2026",
-    org: "School Education Department Balochistan, Danish Schools Project",
-    posts: 4,
-    service: "Government",
-    location: "Quetta, Balochistan",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/danish-schools-balochistan-jobs-2026-4.html"
-  },
-  {
-    title: "BASIP Jobs 2026 – 34 Posts, Last Date 22 Dec 2026",
-    org: "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
-    posts: 34,
-    service: "NTAS",
-    location: "Rawalpindi",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/basip-jobs-2026-34-posts-last-date-22.html"
-  },
-  {
-    title: "Fazaia FCPS-II Training Sargodha Jobs 2026 – Last Date 22 Dec 2026",
-    org: "Fazaia Postgraduate Medical Institute, PAF Hospital Mushaf Sargodha",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Sargodha, Punjab",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fazaia-fcps-ii-training-sargodha-jobs.html"
-  },
-  {
-    title: "Fazaia FCPS-II Training Kamra Jobs 2026 – Last Date 22 Dec 2026",
-    org: "Fazaia Postgraduate Medical Institute, PAC Hospital Kamra",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Kamra, Punjab",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fazaia-fcps-ii-training-kamra-jobs-2026.html"
-  },
-  {
-    title: "Fazaia FCPS-II Training Karachi Jobs 2026 – Last Date 22 Dec 2026",
-    org: "Fazaia Postgraduate Medical Institute, PAF Hospital Faisal Karachi",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Karachi, Sindh",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/fazaia-fcps-ii-training-karachi-jobs.html"
-  },
-  {
-    title: "PECTAA Lahore Jobs 2026 – 30 Field Force Posts, Last Date 22 Dec 2026",
-    org: "Punjab Education Curriculum, Training & Assessment Authority (PECTAA), Lahore",
-    posts: 30,
-    service: "Government",
-    location: "Punjab",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pectaa-lahore-jobs-2026-30-field-force.html"
-  },
-  {
-    title: "Punjab Wildlife Department Jobs 2026 – 3 Posts, Last Date 22 Dec 2026",
-    org: "Punjab Wildlife & Parks Department, Eco-tourism Project",
-    posts: 3,
-    service: "Government",
-    location: "Changa Manga, Punjab",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-wildlife-department-jobs-2026-3.html"
-  },
-  {
-    title: "First Women Bank Jobs 2026 – 4 Posts Karachi, Last Date 22 Dec 2026",
-    org: "First Women Bank Ltd",
-    posts: 4,
-    service: "Government",
-    location: "Karachi",
-    deadline: "2026-12-22",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/first-women-bank-jobs-2026-4-posts.html"
-  },
   {
     title: "Quaid-e-Azam Medical College Bahawalpur Jobs 2026 – 10 Teaching Faculty Posts",
     org: "Quaid-e-Azam Medical College & Allied Institutions, Bahawalpur",
@@ -635,6 +518,8 @@ const JOBS = [
   {title: "Deputy Commissioner Office Sanghar Jobs 2026 – 30 Posts, Last Date 31 Dec 2026", org: "Deputy Commissioner Office Sanghar", posts: 30, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-commissioner-office-sanghar-jobs.html", image: "https://jobs92.pk/uploads/ingest_20261218_0f1715ec271d.png"},
   {title: "PHED Shaheed Benazirabad Jobs 2026 – 21 Posts, Last Date 31 Dec 2026", org: "Public Health Engineering Division Shaheed Benazirabad", posts: 21, service: "Government", location: "Shaheed Benazirabad", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shaheed-benazirabad-jobs-2026-21.html", image: "https://jobs92.pk/uploads/ingest_20261217_10b71a764064.jpg"},
   {title: "District Council Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026", org: "District Council Sanghar", posts: 13, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-council-sanghar-jobs-2026-13.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/district-council-sanghar-jobs-2026-13-posts-fireman-naib-qasid-1.jpg?w=1200&ssl=1"},
+  {title: "Livestock Sanghar Jobs 2026 – 8 Posts, Last Date 31 Dec 2026", org: "Deputy Director Livestock Sanghar", posts: 8, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/livestock-sanghar-jobs-2026-8-posts.html", image: "https://asami.pk/ads/deputy-director-livestock-animal-husbandry-sanghar-bps-1-4-jobs-2026.jpg"},
+  {title: "Chotiari Reservoir Sanghar Jobs 2026 – 10 Posts, Last Date 31 Dec 2026", org: "Chotiari Reservoir (I) Division Sanghar", posts: 10, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/chotiari-reservoir-sanghar-jobs-2026-10.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-chotiari-reservoir-division-sanghar-new-jobs-2026.jpg"},
   {
     title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
     org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
@@ -654,6 +539,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/irrigation-thar-division-jobs-2026-74.html",
     image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481600/jobsir/job_ads/20261217_092211/3.webp"
   },
+  {title: "PHED Khairpur Ranipur Jobs 2026 – 25 Posts, Apply by 1 Jan 2027", org: "PHED Division-II Khairpur @ Ranipur", posts: 25, service: "Government", location: "Khairpur", deadline: "2027-01-01", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-khairpur-ranipur-jobs-2026-25-posts.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/public-health-engineering-division-ii-khairpur-ranipur-new-jobs-2026-ad-2026-12-19.jpg"},
   {title: "Mithrao Division Mirpurkhas Jobs 2026 – 13 Posts Sanghar, Last Date 2 Jan 2027", org: "Executive Engineer Mithrao Division Mirpurkhas, Irrigation Department", posts: 13, service: "Government", location: "Sanghar", deadline: "2027-01-02", url: "https://pakistanjobsalert7.blogspot.com/2026/12/mithrao-division-mirpurkhas-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHP9MRcCXS1mXikdpFWFEznXcCEBjwS0nFtnuhPqBzJk7IHJm5cFOdlVy9eQ4J-oQt-RyN51dpAlPZU1pV0WDURJzZYoLqwvyqFi4V0C6fDF3oPhiGwJafDnql6hxDoBHXfMVzqPBSI8SWynUSa3j89yuGf7TOChu0vr016o5_Wv83vQluy_0xOVTx-Mg/s1600/mithrao-13.jpg"},
   {title: "Municipal Committee Sanghar Jobs 2026 – 77 Sanitary Worker, Last Date 2 Jan 2027", org: "Municipal Committee Sanghar", posts: 77, service: "Government", location: "Sanghar", deadline: "2027-01-02", url: "https://pakistanjobsalert7.blogspot.com/2026/12/municipal-committee-sanghar-jobs-2026.html", image: "https://careerinpak.com/storage/news/sanghar-ad-upload.webp"},
   {title: "Town Committee Shahpur Chakar Jobs 2026 – 51 Posts, Last Date 4 Jan 2027", org: "Town Committee Shahpur Chakar, District Sanghar", posts: 51, service: "Government", location: "Shahpur Chakar, Sanghar", deadline: "2027-01-04", url: "https://pakistanjobsalert7.blogspot.com/2026/12/town-committee-shahpur-chakar-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKkSXvpKUNhXsuS2bRHBUQ4nVNjF397LWdIvxyTZoMvbayGEhBdDQo3ORFrw6ne-IuGyNMfvejbRkEuDjuV9kB4cd82rdXGoKl6ungZdtD_KkD1MNdCNUxvZ5gozc0dw2zEvnfSK1Bd1KrKTq7K_FmjBhXJefEpwEoOGjeaVUfTzJ5TSGzOeCdxLnIrlk/s1600/poster1-1pm-shahpur-chakar-51.jpg"},
