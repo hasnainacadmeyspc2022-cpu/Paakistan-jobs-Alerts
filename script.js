@@ -1,81 +1,9 @@
-// Verified 2026-12-23 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-24 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "Quaid-e-Azam Medical College Bahawalpur Jobs 2026 – 10 Teaching Faculty Posts",
-    org: "Quaid-e-Azam Medical College & Allied Institutions, Bahawalpur",
-    posts: 10,
-    service: "Government",
-    location: "Bahawalpur, Punjab",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/quaid-e-azam-medical-college-bahawalpur.html"
-  },
-  {
-    title: "Punjab Daanish Schools Teaching Jobs 2026 – 104 Posts, Last Date 23 Dec 2026",
-    org: "Punjab Daanish Schools and Centres of Excellence Authority",
-    posts: 104,
-    service: "Government",
-    location: "Phoolnagar & Sarai Mughal, Punjab",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-daanish-schools-teaching-jobs.html"
-  },
-  {
-    title: "PKLI Filter Clinics Jobs 2026 – 35 Posts, Last Date 23 Dec 2026",
-    org: "Pakistan Kidney and Liver Institute and Research Center (PKLI&RC), Lahore",
-    posts: 35,
-    service: "Government",
-    location: "Punjab",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pkli-filter-clinics-jobs-2026-35-posts.html"
-  },
-  {
-    title: "Sindh Education Department Jobs 2026 – 5 Junior Clerk Posts, Last Date 23 Dec 2026",
-    org: "Sindh School Education & Literacy Department, Education Works",
-    posts: 5,
-    service: "Sindh Job Portal",
-    location: "Hyderabad / Mirpurkhas, Sindh",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-education-department-jobs-2026-5.html"
-  },
-  {
-    title: "Ministry of Commerce Jobs 2026 – Trade & Investment Officer Posts, Last Date 23 Dec 2026",
-    org: "Ministry of Commerce, Government of Pakistan",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Trade missions abroad",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ministry-of-commerce-jobs-2026-trade.html"
-  },
-  {
-    title: "COMSATS Lahore Jobs 2026 – Visiting Faculty, Last Date 23 Dec 2026",
-    org: "COMSATS University Islamabad, Lahore Campus",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/comsats-lahore-jobs-2026-visiting.html"
-  },
-  {
-    title: "NSICT&R Lahore Jobs 2026 – 125 Posts, Last Date 23 Dec 2026",
-    org: "Nawaz Sharif Institute of Cancer Treatment & Research (NSICT&R), Lahore",
-    posts: 125,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/nsict-lahore-jobs-2026-125-posts-last.html"
-  },
-  {
-    title: "University of Sargodha Jobs 2026 – 142 Teaching Posts, Last Date 23 Dec 2026",
-    org: "University of Sargodha",
-    posts: 142,
-    service: "Government",
-    location: "Sargodha, Punjab",
-    deadline: "2026-12-23",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/university-of-sargodha-jobs-2026-142.html"
-  },
   {
     title: "Election Commission of Pakistan AI Jobs 2026 – 5 Posts, Last Date 24 Dec 2026",
     org: "Election Commission of Pakistan (ECP), Islamabad",
@@ -553,6 +481,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-judge-kohistan.html"
   },
   {title: "College Education Works Mirpurkhas Jobs 2026 – 8 Posts, Last Date 5 Jan 2027", org: "College Education Works Division Mirpurkhas", posts: 8, service: "Government", location: "Mirpurkhas", deadline: "2027-01-05", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-mirpurkhas-jobs.html", image: "https://tipbloghub.com/wp-content/uploads/2026/12/college-education-works-mirpurkhas-jobs-2027-advertisement.webp"},
+  {title: "Municipal Committee Shahdadpur Jobs 2026 – 163 Posts, Last Date 5 Jan 2027", org: "Municipal Committee Shahdadpur", posts: 163, service: "Government", location: "Shahdadpur, Sanghar", deadline: "2027-01-05", url: "https://pakistanjobsalert7.blogspot.com/2026/12/municipal-committee-shahdadpur-jobs.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-municipal-committee-shahdadpur-new-jobs-2026.jpg"},
   {
     title: "SPSC Consolidated Advertisement No. 09/2026 – 2,285 ASI Investigation Posts, Sindh Police",
     org: "Sindh Public Service Commission (SPSC) – Home Department (Sindh Police)",
@@ -573,6 +502,7 @@ const JOBS = [
   },
   {title: "Minorities Affairs Sindh Jobs 2026 – 25 Posts, Last Date 6 Jan 2027", org: "Minorities Affairs Department Sindh", posts: 25, service: "Government", location: "Karachi", deadline: "2027-01-06", url: "https://pakistanjobsalert7.blogspot.com/2026/12/minorities-affairs-sindh-jobs-2026-25.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikRaGSCf6VCiiUI69XivGgfF65EbsPGSdjnYRTERp76mexpdZWZ8cpgKdrnVXPCJQcFKPKeLzii-z67oNASzJRi-pDl9LUk1bdFMVJXKKLSSykXNpx5EiHlkaGnlRPWTrqm95q5QJ4GG_fx0adkgZ9fvKYGhhLXTaTZEJycnav1MWi2n3nTl_2nWxw9co/s1600/90542.webp"},
   {title: "Sindh Wildlife Department Jobs 2026 – 194 Posts, Last Date 7 Jan 2027", org: "Sindh Wildlife Department", posts: 194, service: "Government", location: "Sindh", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-wildlife-department-jobs-2026-194.html", image: "https://careerinpak.com/storage/news/wildlife-ad-upload.webp"},
+  {title: "Regional Directorate Colleges Sukkur Jobs 2026 – 45 Posts, Last Date 7 Jan 2027", org: "Regional Directorate of Colleges Sukkur", posts: 45, service: "Government", location: "Sukkur", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/regional-directorate-colleges-sukkur.html", image: "https://jobs92.pk/uploads/ingest_20261223_159a52b0ef92.jpg"},
   {
     title: "District and Sessions Judge Tank Jobs 2026 – 7 Posts, Last Date 8 Jan 2027",
     org: "District & Sessions Judge Tank",
@@ -592,6 +522,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-phed-jobs-2026-17-research.html"
   },
   {title: "PHED Ghotki Jobs 2026 – 26 Posts, Last Date 11 Jan 2027", org: "Public Health Engineering Division Ghotki", posts: 26, service: "Government", location: "Ghotki", deadline: "2027-01-11", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-ghotki-jobs-2026-26-posts-last.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/public-health-engineering-division-ghotki-new-jobs-2026-ad-2026-12-19.jpg"},
+  {title: "PHED Sukkur Jobs 2026 – 7 Posts, Last Date 11 Jan 2027", org: "Public Health Engineering Department Sukkur", posts: 7, service: "Government", location: "Sukkur", deadline: "2027-01-11", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sukkur-jobs-2026-7-posts-last-date.html", image: "https://paperjobsads.com/wp-content/uploads/2026/12/chowkidar-driver-peon-jobs-at-phed-sukkur-20261221-dawn-p208.jpg"},
   {
     title: "BPSC Jobs 2026 – 102 Posts, Advertisement No. 10/2026, Last Date 12 Jan 2027",
     org: "Balochistan Public Service Commission (BPSC)",
