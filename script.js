@@ -1,45 +1,9 @@
-// Verified 2026-12-24 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-25 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "Election Commission of Pakistan AI Jobs 2026 – 5 Posts, Last Date 24 Dec 2026",
-    org: "Election Commission of Pakistan (ECP), Islamabad",
-    posts: 5,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-24",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/election-commission-of-pakistan-ai-jobs.html"
-  },
-  {
-    title: "Science & IT Department Balochistan Jobs 2026 – 19 Posts, Last Date 24 Dec 2026",
-    org: "Science & IT Department Balochistan, Quetta Green Digital Corridor",
-    posts: 19,
-    service: "Government",
-    location: "Quetta, Balochistan",
-    deadline: "2026-12-24",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/science-it-department-balochistan-jobs.html"
-  },
-  {
-    title: "Gujranwala Medical College Jobs 2026 – 3 Faculty Posts, Last Date 24 Dec 2026",
-    org: "Gujranwala Medical College",
-    posts: 3,
-    service: "Government",
-    location: "Gujranwala, Punjab",
-    deadline: "2026-12-24",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/gujranwala-medical-college-jobs-2026-3.html"
-  },
-  {
-    title: "Rawalpindi Medical University Jobs 2026 – 2 Faculty Posts, Last Date 24 Dec 2026",
-    org: "Rawalpindi Medical University",
-    posts: 2,
-    service: "Government",
-    location: "Rawalpindi, Punjab",
-    deadline: "2026-12-24",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/rawalpindi-medical-university-jobs-2026.html"
-  },
   {
     title: "Sports & Youth Affairs Punjab Jobs 2026 – 7 Posts, CM Youth Engagement Programme",
     org: "Directorate General of Sports & Youth Affairs, Punjab",
@@ -503,6 +467,7 @@ const JOBS = [
   {title: "Minorities Affairs Sindh Jobs 2026 – 25 Posts, Last Date 6 Jan 2027", org: "Minorities Affairs Department Sindh", posts: 25, service: "Government", location: "Karachi", deadline: "2027-01-06", url: "https://pakistanjobsalert7.blogspot.com/2026/12/minorities-affairs-sindh-jobs-2026-25.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikRaGSCf6VCiiUI69XivGgfF65EbsPGSdjnYRTERp76mexpdZWZ8cpgKdrnVXPCJQcFKPKeLzii-z67oNASzJRi-pDl9LUk1bdFMVJXKKLSSykXNpx5EiHlkaGnlRPWTrqm95q5QJ4GG_fx0adkgZ9fvKYGhhLXTaTZEJycnav1MWi2n3nTl_2nWxw9co/s1600/90542.webp"},
   {title: "Sindh Wildlife Department Jobs 2026 – 194 Posts, Last Date 7 Jan 2027", org: "Sindh Wildlife Department", posts: 194, service: "Government", location: "Sindh", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-wildlife-department-jobs-2026-194.html", image: "https://careerinpak.com/storage/news/wildlife-ad-upload.webp"},
   {title: "Regional Directorate Colleges Sukkur Jobs 2026 – 45 Posts, Last Date 7 Jan 2027", org: "Regional Directorate of Colleges Sukkur", posts: 45, service: "Government", location: "Sukkur", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/regional-directorate-colleges-sukkur.html", image: "https://jobs92.pk/uploads/ingest_20261223_159a52b0ef92.jpg"},
+  {title: "Education Works Sanghar Jobs 2026 – 6 Posts, Last Date 7 Jan 2027", org: "Education Works Division Sanghar", posts: 6, service: "Government", location: "Sanghar", deadline: "2027-01-07", url: "https://pakistanjobsalert7.blogspot.com/2026/12/education-works-sanghar-jobs-2026-6.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-education-works-division-sanghar-new-jobs-2026.jpg"},
   {
     title: "District and Sessions Judge Tank Jobs 2026 – 7 Posts, Last Date 8 Jan 2027",
     org: "District & Sessions Judge Tank",
@@ -512,6 +477,7 @@ const JOBS = [
     deadline: "2027-01-08",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-sessions-judge-tank-jobs-2026.html"
   },
+  {title: "College Education Works Sukkur Jobs 2026 – 4 Posts, Last Date 8 Jan 2027", org: "College Education Works Circle Sukkur", posts: 4, service: "Government", location: "Sukkur", deadline: "2027-01-08", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-sukkur-jobs.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRaYsiPP1nT_pDQVQKfapECFAv61B_JkDSxVo45dP28R1kAO5liyTpbaeUXOdjuJ1x52FZUB6xSC_vPjVhfkLkRQRj6B9qFAqtT90hYdmSR3y4U1G8aoxaGMoaHxY-CbERNDSu2To1wK_94745e6KfNzWKzUkkpExjYsYgSc8aJ6uobrEA2PfSxru9sfI/s1600/ad-original.jpg"},
   {
     title: "Sindh PHED Jobs 2026 – 17 Research Assistant Posts, Last Date 11 Jan 2027",
     org: "Public Health Engineering & Rural Development Department, Sindh",
@@ -570,6 +536,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-court-kharan-jobs.html"
   },
   {title: "PHED Khairpur Jobs 2026 – 22 Posts, Last Date 18 Jan 2027", org: "Public Health Engineering Division-I Khairpur", posts: 22, service: "Government", location: "Khairpur", deadline: "2027-01-18", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-khairpur-jobs-2026-22-posts-last.html", image: "https://careerinpak.com/storage/news/khairpur-ad-upload.webp"},
+  {title: "Fisheries Kambar Shahdadkot Jobs 2026 – 6 Posts, Last Date 20 Jan 2027", org: "Deputy Director Fisheries Kambar @ Shahdadkot", posts: 6, service: "Government", location: "Kambar Shahdadkot", deadline: "2027-01-20", url: "https://pakistanjobsalert7.blogspot.com/2026/12/fisheries-kambar-shahdadkot-jobs-2026-6.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-deputy-director-fisheries-kambar-shahdadkot-new-jobs-2026.jpg"},
   {title: "Planning & Development Sindh Jobs 2026 – 23 Research Associate, Last Date 22 Jan 2027", org: "Planning & Development Department Sindh", posts: 23, service: "Government", location: "Karachi", deadline: "2027-01-22", url: "https://pakistanjobsalert7.blogspot.com/2026/12/planning-development-sindh-jobs-2026-23.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/sindh-planning-development-department-jobs-2026-23-research-as-1.jpg?w=1200&ssl=1"},
   {
     title: "Pakistan Army Technical Cadet Course 2026 – Registration Last Date 31 Jan 2027",
