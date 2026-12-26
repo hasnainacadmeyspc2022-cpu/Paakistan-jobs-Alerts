@@ -1,72 +1,9 @@
-// Verified 2026-12-25 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-26 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "Sports & Youth Affairs Punjab Jobs 2026 – 7 Posts, CM Youth Engagement Programme",
-    org: "Directorate General of Sports & Youth Affairs, Punjab",
-    posts: 7,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-sports-cm-youth-engagement.html"
-  },
-  {
-    title: "Pakistan Navy Sailor Jobs 2026 – Batch A-2026, Last Date 25 Dec 2026",
-    org: "Pakistan Navy",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Pakistan",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-navy-sailor-jobs-2026-batch.html"
-  },
-  {
-    title: "ADOP Islamabad Jobs 2026 – 6 Posts, Last Date 25 Dec 2026",
-    org: "Anti-Doping Organization of Pakistan (ADOP), Islamabad",
-    posts: 6,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/adop-islamabad-jobs-2026-6-posts-last.html"
-  },
-  {
-    title: "Supreme Court of Pakistan Jobs 2026 – 4 IT Posts, Last Date 25 Dec 2026",
-    org: "Supreme Court of Pakistan, Islamabad",
-    posts: 4,
-    service: "HEC ETC",
-    location: "Islamabad",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/supreme-court-of-pakistan-jobs-2026-4.html"
-  },
-  {
-    title: "Finance Division Jobs 2026 – Director Domestic Debt, Last Date 25 Dec 2026",
-    org: "Finance Division, Debt Management Office, Islamabad",
-    posts: 1,
-    service: "National Job Portal",
-    location: "Islamabad",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/finance-division-jobs-2026-director.html"
-  },
-  {
-    title: "National Bank of Pakistan Jobs 2026 – Officer Posts, Last Date 25 Dec 2026",
-    org: "National Bank of Pakistan",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Pakistan",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-bank-of-pakistan-jobs-2026_02133861677.html"
-  },
-  {
-    title: "Meezan Bank Karachi Jobs 2026 – Manager Complaints, Last Date 25 Dec 2026",
-    org: "Meezan Bank",
-    posts: 1,
-    service: "Private",
-    location: "Karachi",
-    deadline: "2026-12-25",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/meezan-bank-karachi-jobs-2026-manager.html"
-  },
   {
     title: "COMSATS University Jobs 2026 – 71 Posts, Last Date 26 Dec 2026",
     org: "COMSATS University Islamabad",
@@ -478,6 +415,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-sessions-judge-tank-jobs-2026.html"
   },
   {title: "College Education Works Sukkur Jobs 2026 – 4 Posts, Last Date 8 Jan 2027", org: "College Education Works Circle Sukkur", posts: 4, service: "Government", location: "Sukkur", deadline: "2027-01-08", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-sukkur-jobs.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRaYsiPP1nT_pDQVQKfapECFAv61B_JkDSxVo45dP28R1kAO5liyTpbaeUXOdjuJ1x52FZUB6xSC_vPjVhfkLkRQRj6B9qFAqtT90hYdmSR3y4U1G8aoxaGMoaHxY-CbERNDSu2To1wK_94745e6KfNzWKzUkkpExjYsYgSc8aJ6uobrEA2PfSxru9sfI/s1600/ad-original.jpg"},
+  {title: "Irrigation Nusrat Division Shahpur Chakar Jobs 2026 – 9 Posts, Last Date 9 Jan 2027", org: "Nusrat Division Shaheed Benazirabad (Shahpur Chakar)", posts: 9, service: "Government", location: "Shahpur Chakar, Sanghar", deadline: "2027-01-09", url: "https://pakistanjobsalert7.blogspot.com/2026/12/irrigation-nusrat-division-shahpur.html", image: "https://paperjobsads.com/wp-content/uploads/2026/12/staff-vacancies-at-executive-engineer-nasrat-division-sba-20261225-karachi-p8.jpg"},
   {
     title: "Sindh PHED Jobs 2026 – 17 Research Assistant Posts, Last Date 11 Jan 2027",
     org: "Public Health Engineering & Rural Development Department, Sindh",
@@ -498,6 +436,7 @@ const JOBS = [
     deadline: "2027-01-12",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/bpsc-jobs-2026-102-posts-advertisement.html"
   },
+  {title: "PHED Dadu Jobs 2026 – 18 Posts, Last Date 12 Jan 2027", org: "PHED (Development) Division Dadu", posts: 18, service: "Government", location: "Dadu", deadline: "2027-01-12", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-dadu-jobs-2026-18-posts-last-date.html", image: "https://asami.pk/ads/phed-division-dadu-bps-1-4-jobs-2026.jpg"},
   {
     title: "Pakistan Army Female Doctor Captain Jobs 2026 – Last Date 13 Jan 2027",
     org: "Pakistan Army, Army Medical Corps",
@@ -508,6 +447,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-army-female-doctor-captain.html"
   },
   {title: "PHED Larkana Jobs 2026 – 22 Posts, Last Date 14 Jan 2027", org: "Public Health Engineering Division Larkana", posts: 22, service: "Government", location: "Larkana", deadline: "2027-01-14", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-larkana-jobs-2026-22-posts-last.html", image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481603/jobsir/job_ads/20261217_092211/5.webp"},
+  {title: "PHED Matiari Jobs 2026 – 5 Posts, Last Date 14 Jan 2027", org: "PHED Division Matiari", posts: 5, service: "Government", location: "Matiari", deadline: "2027-01-14", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-matiari-jobs-2026-5-posts-last.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-public-health-engineering-division-matiari-new-jobs-2026.jpg"},
   {
     title: "Sumitomo Corporation Karachi Jobs 2026 – Business Executive, Last Date 15 Jan 2027",
     org: "Sumitomo Corporation",
