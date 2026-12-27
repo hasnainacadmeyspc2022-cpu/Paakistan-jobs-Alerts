@@ -1,91 +1,9 @@
-// Verified 2026-12-26 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-27 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "COMSATS University Jobs 2026 – 71 Posts, Last Date 26 Dec 2026",
-    org: "COMSATS University Islamabad",
-    posts: 71,
-    service: "Government",
-    location: "Multiple campuses",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/comsats-university-jobs-2026-71-posts.html"
-  },
-  {
-    title: "SICHN Larkana Jobs 2026 – Doctor & Staff Posts, Last Date 26 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Larkana",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Larkana, Sindh",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-larkana-jobs-2026-doctor-staff.html"
-  },
-  {
-    title: "SICHN Shaheed Benazirabad Jobs 2026 – Doctor & Lab Posts, Last Date 26 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Shaheed Benazirabad",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Shaheed Benazirabad, Sindh",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-shaheed-benazirabad-jobs-2026.html"
-  },
-  {
-    title: "SICHN Mirpurkhas Jobs 2026 – Doctor Posts, Last Date 26 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Mirpurkhas",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Mirpurkhas, Sindh",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-mirpurkhas-jobs-2026-doctor-posts.html"
-  },
-  {
-    title: "SICHN Mirpur Mathelo Jobs 2026 – Doctor & Staff Posts, Last Date 26 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Mirpur Mathelo",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Mirpur Mathelo, Sindh",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-mirpur-mathelo-jobs-2026-doctor.html"
-  },
-  {
-    title: "SICHN Qambar Jobs 2026 – Doctor & Staff Posts, Last Date 26 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Qambar",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Qambar, Sindh",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-qambar-jobs-2026-doctor-staff.html"
-  },
-  {
-    title: "SICHN Karachi Jobs 2026 – Doctor & Staff Posts, Last Date 26 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN), Government of Sindh",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Karachi",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-karachi-jobs-2026-doctor-staff.html"
-  },
-  {
-    title: "Bank of Punjab Jobs 2026 – 3 Software Posts, Last Date 26 Dec 2026",
-    org: "Bank of Punjab",
-    posts: 3,
-    service: "Government",
-    location: "Lahore",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/bank-of-punjab-jobs-2026-3-software.html"
-  },
-  {
-    title: "MSF Karachi Jobs 2026 – Mental Health Supervisor, Last Date 26 Dec 2026",
-    org: "MSF Belgium",
-    posts: 1,
-    service: "NGO",
-    location: "Karachi",
-    deadline: "2026-12-26",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/msf-karachi-jobs-2026-mental-health.html"
-  },
-  {title: "Sindh Police Security Unit Karachi Jobs 2026 – 9 Posts, Last Date 26 Dec 2026", org: "Sindh Police Security Unit, South Zone Karachi", posts: 9, service: "Government", location: "Karachi", deadline: "2026-12-26", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-police-security-unit-karachi-jobs.html", image: "https://pakjobalert.pk/wp-content/uploads/2026/12/Sindh-Police-Security-Unit-Jobs-Advertisement-840x1024.jpg"},
   {
     title: "Ministry of Defence Jobs 2026 – Deputy Chief of Protocol, Last Date 27 Dec 2026",
     org: "Ministry of Defence, Rawalpindi",
@@ -415,6 +333,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-sessions-judge-tank-jobs-2026.html"
   },
   {title: "College Education Works Sukkur Jobs 2026 – 4 Posts, Last Date 8 Jan 2027", org: "College Education Works Circle Sukkur", posts: 4, service: "Government", location: "Sukkur", deadline: "2027-01-08", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-sukkur-jobs.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRaYsiPP1nT_pDQVQKfapECFAv61B_JkDSxVo45dP28R1kAO5liyTpbaeUXOdjuJ1x52FZUB6xSC_vPjVhfkLkRQRj6B9qFAqtT90hYdmSR3y4U1G8aoxaGMoaHxY-CbERNDSu2To1wK_94745e6KfNzWKzUkkpExjYsYgSc8aJ6uobrEA2PfSxru9sfI/s1600/ad-original.jpg"},
+  {title: "Trauma Centre Berani Sanghar Jobs 2026 – 8 Posts, Last Date 8 Jan 2027", org: "Shaheed Benazir Bhutto Trauma Centre Berani", posts: 8, service: "Government", location: "Berani, Sanghar", deadline: "2027-01-08", url: "https://pakistanjobsalert7.blogspot.com/2026/12/trauma-centre-berani-sanghar-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5t1xvP6qDLb4os8IC2GLFCFjaSbBkhvQh-RbOZODaLqKaKR1BVBCmGEO9uPGJyniUbWE1CYoqDRzN-114tQwip2klIJL1KsDZg-uNGKk6d-xUyZtBKs8pSKEe2tzTp9iDi1zI8vXVECAcQOCMWKGO67dTnmUp9Ru40ezhfA0Ie3TLjzkU4o2RwZ8zJRY/s1600/3-berani-8.jpg"},
   {title: "Irrigation Nusrat Division Shahpur Chakar Jobs 2026 – 9 Posts, Last Date 9 Jan 2027", org: "Nusrat Division Shaheed Benazirabad (Shahpur Chakar)", posts: 9, service: "Government", location: "Shahpur Chakar, Sanghar", deadline: "2027-01-09", url: "https://pakistanjobsalert7.blogspot.com/2026/12/irrigation-nusrat-division-shahpur.html", image: "https://paperjobsads.com/wp-content/uploads/2026/12/staff-vacancies-at-executive-engineer-nasrat-division-sba-20261225-karachi-p8.jpg"},
   {
     title: "Sindh PHED Jobs 2026 – 17 Research Assistant Posts, Last Date 11 Jan 2027",
@@ -466,6 +385,7 @@ const JOBS = [
     deadline: "2027-01-15",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/sgs-pakistan-karachi-jobs-2026.html"
   },
+  {title: "SESSI Sindh Jobs 2026 – 362 Posts, Last Date 15 Jan 2027", org: "SESSI Sindh", posts: 362, service: "Government", location: "Karachi, Sindh", deadline: "2027-01-15", url: "https://pakistanjobsalert7.blogspot.com/2026/12/sessi-sindh-jobs-2026-362-posts-last.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYEqvp8xFQQ5N-cNEaiNS7Gj0oxuY_LgkSsde3w1fCcdw5vw6bXfaOdE-kK4Qr4r-BHt9gQV1XXP8V0z5btQBu9lL0P2o1rRGTOWNTiMo4Z_or_NK0e7T-xjEZYHol_6p02ciTTKyZ-5JygiaBpuKgLL86uQJSBpz4Op1i06CSPcttJyR8RLqIBh4W8xo/s1600/1-sessi-362.jpg"},
   {
     title: "District and Sessions Court Kharan Jobs 2026 – 11 Posts, Last Date 16 Jan 2027",
     org: "Office of the District and Sessions Judge, Kharan, Balochistan",
