@@ -1,45 +1,9 @@
-// Verified 2026-12-27 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-28 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "Ministry of Defence Jobs 2026 – Deputy Chief of Protocol, Last Date 27 Dec 2026",
-    org: "Ministry of Defence, Rawalpindi",
-    posts: 1,
-    service: "Government",
-    location: "Rawalpindi",
-    deadline: "2026-12-27",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ministry-of-defence-jobs-2026-deputy.html"
-  },
-  {
-    title: "National Forensics Agency Jobs 2026 – 15 Posts, Last Date 27 Dec 2026",
-    org: "National Forensics Agency (NFA), Islamabad",
-    posts: 15,
-    service: "National Job Portal",
-    location: "Islamabad",
-    deadline: "2026-12-27",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/national-forensics-agency-jobs-2026-15.html"
-  },
-  {
-    title: "IBA Karachi Jobs 2026 – 2 Assistant Manager Posts, Last Date 27 Dec 2026",
-    org: "Institute of Business Administration (IBA) Karachi",
-    posts: 2,
-    service: "Government",
-    location: "Karachi",
-    deadline: "2026-12-27",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/iba-karachi-jobs-2026-2-assistant.html"
-  },
-  {
-    title: "ZTBL Jobs 2026 – 3 IT Posts, Last Date 27 Dec 2026",
-    org: "Zarai Taraqiati Bank Limited (ZTBL)",
-    posts: 3,
-    service: "Government",
-    location: "Pakistan",
-    deadline: "2026-12-27",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/ztbl-jobs-2026-3-it-posts-last-date-27.html"
-  },
   {
     title: "SPSC Jobs 2026 – 62 Posts, Advertisement No. 09/2026, Last Date 28 Dec 2026",
     org: "Sindh Public Service Commission (SPSC)",
@@ -158,6 +122,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/legal-aid-society-jobs-2026-7-community.html"
   },
   {title: "PHED Shikarpur Jobs 2026 – 74 Posts, Last Date 30 Dec 2026", org: "Public Health Engineering Division Shikarpur", posts: 74, service: "Government", location: "Shikarpur", deadline: "2026-12-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shikarpur-jobs-2026-74-posts-last.html", image: "https://asami.pk/ads/phed-division-shikarpur-bps-1-4-jobs-2026.webp"},
+  {title: "DEO South Karachi Jobs 2026 – 54 Posts, Last Date 30 Dec 2026", org: "DEO South Karachi", posts: 54, service: "Government", location: "Karachi South, Sindh", deadline: "2026-12-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/deo-south-karachi-jobs-2026-54-posts.html", image: "https://careerinpak.com/storage/news/deo-ad.webp"},
   {
     title: "Punjab Agriculture Department AARI Jobs 2026 – 25 Posts, Last Date 31 Dec 2026",
     org: "Government of Punjab, Agriculture Department (Ayub Agricultural Research Institute, Faisalabad)",
@@ -267,6 +232,7 @@ const JOBS = [
   {title: "District Council Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026", org: "District Council Sanghar", posts: 13, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-council-sanghar-jobs-2026-13.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/district-council-sanghar-jobs-2026-13-posts-fireman-naib-qasid-1.jpg?w=1200&ssl=1"},
   {title: "Livestock Sanghar Jobs 2026 – 8 Posts, Last Date 31 Dec 2026", org: "Deputy Director Livestock Sanghar", posts: 8, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/livestock-sanghar-jobs-2026-8-posts.html", image: "https://asami.pk/ads/deputy-director-livestock-animal-husbandry-sanghar-bps-1-4-jobs-2026.jpg"},
   {title: "Chotiari Reservoir Sanghar Jobs 2026 – 10 Posts, Last Date 31 Dec 2026", org: "Chotiari Reservoir (I) Division Sanghar", posts: 10, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/chotiari-reservoir-sanghar-jobs-2026-10.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-chotiari-reservoir-division-sanghar-new-jobs-2026.jpg"},
+  {title: "Poultry Production Sanghar Jobs 2026 – 4 Posts, Last Date 31 Dec 2026", org: "Poultry Production & Research Sanghar", posts: 4, service: "Government", location: "Sanghar, Sindh", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/poultry-production-sanghar-jobs-2026-4.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQvse3V8c8nFuEZt3dDvZrIgaCPZS1yQQijU-nY9fi8zsxFMdO2-6ZIB0K6e2E9sQouREzzZ0bFH-ZGKwjU-r-IAo1RFM1qMmWW7LEdF8Da8pmXKPgpdJrTIVb1_ZqHvYe-vHSlFNyjKwhHBqnAIg-h58GjtAlFmST6ndZTk01Jh1dKyMEj9C0m1LpiGw/s1600/ad-original.jpg"},
   {
     title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
     org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
@@ -395,6 +361,7 @@ const JOBS = [
     deadline: "2027-01-16",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-and-sessions-court-kharan-jobs.html"
   },
+  {title: "Karachi Port Trust KPT Jobs 2026 – 14 Posts, Last Date 16 Jan 2027", org: "Karachi Port Trust", posts: 14, service: "Government", location: "Karachi, Sindh", deadline: "2027-01-16", url: "https://pakistanjobsalert7.blogspot.com/2026/12/karachi-port-trust-kpt-jobs-2026-14.html", image: "https://jobs92.pk/uploads/thumbs/800/ingest_20261227_80a645dc7232.jpg.webp"},
   {title: "PHED Khairpur Jobs 2026 – 22 Posts, Last Date 18 Jan 2027", org: "Public Health Engineering Division-I Khairpur", posts: 22, service: "Government", location: "Khairpur", deadline: "2027-01-18", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-khairpur-jobs-2026-22-posts-last.html", image: "https://careerinpak.com/storage/news/khairpur-ad-upload.webp"},
   {title: "Fisheries Kambar Shahdadkot Jobs 2026 – 6 Posts, Last Date 20 Jan 2027", org: "Deputy Director Fisheries Kambar @ Shahdadkot", posts: 6, service: "Government", location: "Kambar Shahdadkot", deadline: "2027-01-20", url: "https://pakistanjobsalert7.blogspot.com/2026/12/fisheries-kambar-shahdadkot-jobs-2026-6.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-deputy-director-fisheries-kambar-shahdadkot-new-jobs-2026.jpg"},
   {title: "Planning & Development Sindh Jobs 2026 – 23 Research Associate, Last Date 22 Jan 2027", org: "Planning & Development Department Sindh", posts: 23, service: "Government", location: "Karachi", deadline: "2027-01-22", url: "https://pakistanjobsalert7.blogspot.com/2026/12/planning-development-sindh-jobs-2026-23.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/sindh-planning-development-department-jobs-2026-23-research-as-1.jpg?w=1200&ssl=1"},
