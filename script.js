@@ -1,18 +1,45 @@
-// Verified 2026-12-29 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-30 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
+  {
+    title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
+    org: "Public Health Engineering Division Sanghar",
+    posts: 13,
+    service: "Government",
+    location: "Sanghar, Sindh",
+    deadline: "2026-12-31",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sanghar-jobs-2026-13-posts-last.html"
+  },
+  {
+    title: "Drainage Division Sanghar Jobs 2026 – 9 Posts, Last Date 12 Jan 2027",
+    org: "Drainage Division Sanghar",
+    posts: 9,
+    service: "Government",
+    location: "Sanghar, Sindh",
+    deadline: "2027-01-12",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/drainage-division-sanghar-jobs-2026-9.html"
+  },
+  {
+    title: "District Health Office Kashmore Kandhkot Jobs 2026 – 149 Posts, Last Date 13 Jan 2027",
+    org: "District Health Office Kashmore Kandhkot",
+    posts: 149,
+    service: "Government",
+    location: "Kandhkot, Sindh",
+    deadline: "2027-01-13",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-health-office-kashmore.html"
+  },
+  {
+    title: "Deputy Director Fisheries Larkana Jobs 2026 – 11 Posts, Last Date 20 Jan 2027",
+    org: "Deputy Director Fisheries Larkana",
+    posts: 11,
+    service: "Government",
+    location: "Larkana, Sindh",
+    deadline: "2027-01-20",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-director-fisheries-larkana-jobs.html"
+  },
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "SICHN Sujawal Jobs 2026 – Doctor & Staff Posts, Last Date 29 Dec 2026",
-    org: "Sindh Institute of Child Health & Neonatology (SICHN)",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Sujawal, Sindh",
-    deadline: "2026-12-29",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/sichn-sujawal-jobs-2026-doctor-staff.html"
-  },
   {
     title: "Punjab Health Department Jobs 2026 – Community Health Inspector, Last Date 30 Dec 2026",
     org: "Punjab Health & Population Department, Maryam Nawaz Community Health Services",
