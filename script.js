@@ -335,7 +335,7 @@ function render() {
         : `<span class="badge">${left} days left</span>`;
     return `<article class="card">
       <h2><a href="${j.url}" target="_blank" rel="noopener">${j.title}</a></h2>
-      ${j.image ? `<a href="${j.image}" target="_blank" rel="noopener"><img src="${j.image}" alt="Original advertisement" loading="lazy" style="max-width:100%;height:auto;border-radius:8px;margin:8px 0"></a>` : ""}
+      ${j.image ? `<a href="${j.image}" target="_blank" rel="noopener"><img src="${j.image}" alt="Asal ishtehaar: ${j.title}" loading="lazy" style="max-width:100%;height:auto;border-radius:8px;margin:8px 0"></a>` : ""}
       <p><strong>${j.org}</strong> – ${j.location}</p>
       <div class="meta">
         <span class="badge">${j.service}</span>
@@ -358,3 +358,23 @@ document.getElementById("filters").addEventListener("click", e => {
 });
 searchEl.addEventListener("input", render);
 render();
+
+// SEO: JobPosting schema for Google Jobs / AI search
+(function () {
+  const items = JOBS.filter(j => /^\d{4}-\d{2}-\d{2}$/.test(j.deadline)).map(j => ({
+    "@type": "JobPosting",
+    "title": j.title,
+    "description": j.title + ". " + j.org + ", " + j.location + ". Total posts: " + j.posts + ". Last date to apply: " + j.deadline + ". Full details and original advertisement: " + j.url,
+    "datePosted": "2026-12-31",
+    "validThrough": j.deadline + "T23:59:59+05:00",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": { "@type": "Organization", "name": j.org },
+    "jobLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": j.location, "addressRegion": "Sindh", "addressCountry": "PK" } },
+    "url": j.url,
+    ...(j.image ? { "image": j.image } : {})
+  }));
+  const el = document.createElement("script");
+  el.type = "application/ld+json";
+  el.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": items });
+  document.head.appendChild(el);
+})();
