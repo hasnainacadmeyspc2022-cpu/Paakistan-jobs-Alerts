@@ -1,5 +1,9 @@
-// Verified 2026-12-30 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2026-12-31 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
+  {
+    title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
+    org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
+    posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
   {
     title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
     org: "Public Health Engineering Division Sanghar",
@@ -9,75 +13,6 @@ const JOBS = [
     deadline: "2026-12-31",
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sanghar-jobs-2026-13-posts-last.html"
   },
-  {
-    title: "Drainage Division Sanghar Jobs 2026 – 9 Posts, Last Date 12 Jan 2027",
-    org: "Drainage Division Sanghar",
-    posts: 9,
-    service: "Government",
-    location: "Sanghar, Sindh",
-    deadline: "2027-01-12",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/drainage-division-sanghar-jobs-2026-9.html"
-  },
-  {
-    title: "District Health Office Kashmore Kandhkot Jobs 2026 – 149 Posts, Last Date 13 Jan 2027",
-    org: "District Health Office Kashmore Kandhkot",
-    posts: 149,
-    service: "Government",
-    location: "Kandhkot, Sindh",
-    deadline: "2027-01-13",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-health-office-kashmore.html"
-  },
-  {
-    title: "Deputy Director Fisheries Larkana Jobs 2026 – 11 Posts, Last Date 20 Jan 2027",
-    org: "Deputy Director Fisheries Larkana",
-    posts: 11,
-    service: "Government",
-    location: "Larkana, Sindh",
-    deadline: "2027-01-20",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-director-fisheries-larkana-jobs.html"
-  },
-  {
-    title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
-    org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
-    posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "Punjab Health Department Jobs 2026 – Community Health Inspector, Last Date 30 Dec 2026",
-    org: "Punjab Health & Population Department, Maryam Nawaz Community Health Services",
-    posts: "Multiple posts",
-    service: "Government",
-    location: "Punjab",
-    deadline: "2026-12-30",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-health-department-jobs-2026.html"
-  },
-  {
-    title: "Anti-Corruption Courts KP Jobs 2026 – 4 Posts, Last Date 30 Dec 2026",
-    org: "Anti-Corruption Courts KP (Peshawar/Bannu)",
-    posts: 4,
-    service: "ETEA",
-    location: "Peshawar / Bannu, KP",
-    deadline: "2026-12-30",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/anti-corruption-courts-kp-jobs-2026-4.html"
-  },
-  {
-    title: "Pakistan Digital Authority Jobs 2026 – Consultant, Last Date 30 Dec 2026",
-    org: "Pakistan Digital Authority",
-    posts: 1,
-    service: "Government",
-    location: "Islamabad",
-    deadline: "2026-12-30",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/pakistan-digital-authority-jobs-2026.html"
-  },
-  {
-    title: "Legal Aid Society Jobs 2026 – 7 Community Mobilization Officer Posts, Last Date 30 Dec 2026",
-    org: "Legal Aid Society",
-    posts: 7,
-    service: "NGO",
-    location: "Sindh",
-    deadline: "2026-12-30",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/legal-aid-society-jobs-2026-7-community.html"
-  },
-  {title: "PHED Shikarpur Jobs 2026 – 74 Posts, Last Date 30 Dec 2026", org: "Public Health Engineering Division Shikarpur", posts: 74, service: "Government", location: "Shikarpur", deadline: "2026-12-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shikarpur-jobs-2026-74-posts-last.html", image: "https://asami.pk/ads/phed-division-shikarpur-bps-1-4-jobs-2026.webp"},
-  {title: "DEO South Karachi Jobs 2026 – 54 Posts, Last Date 30 Dec 2026", org: "DEO South Karachi", posts: 54, service: "Government", location: "Karachi South, Sindh", deadline: "2026-12-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/deo-south-karachi-jobs-2026-54-posts.html", image: "https://careerinpak.com/storage/news/deo-ad.webp"},
   {
     title: "Punjab Agriculture Department AARI Jobs 2026 – 25 Posts, Last Date 31 Dec 2026",
     org: "Government of Punjab, Agriculture Department (Ayub Agricultural Research Institute, Faisalabad)",
@@ -270,6 +205,16 @@ const JOBS = [
   },
   {title: "PHED Ghotki Jobs 2026 – 26 Posts, Last Date 11 Jan 2027", org: "Public Health Engineering Division Ghotki", posts: 26, service: "Government", location: "Ghotki", deadline: "2027-01-11", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-ghotki-jobs-2026-26-posts-last.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/public-health-engineering-division-ghotki-new-jobs-2026-ad-2026-12-19.jpg"},
   {title: "PHED Sukkur Jobs 2026 – 7 Posts, Last Date 11 Jan 2027", org: "Public Health Engineering Department Sukkur", posts: 7, service: "Government", location: "Sukkur", deadline: "2027-01-11", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sukkur-jobs-2026-7-posts-last-date.html", image: "https://paperjobsads.com/wp-content/uploads/2026/12/chowkidar-driver-peon-jobs-at-phed-sukkur-20261221-dawn-p208.jpg"},
+  {title: "College Education Works Shaheed Benazirabad Jobs 2026 – 8 Posts, Last Date 11 Jan 2027", org: "College Education Works Shaheed Benazirabad", posts: 8, service: "Government", location: "Nawabshah, Sindh", deadline: "2027-01-11", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-shaheed.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-college-education-works-division-shaheed-benazirabad-new-jobs-2026.jpg"},
+  {
+    title: "Drainage Division Sanghar Jobs 2026 – 9 Posts, Last Date 12 Jan 2027",
+    org: "Drainage Division Sanghar",
+    posts: 9,
+    service: "Government",
+    location: "Sanghar, Sindh",
+    deadline: "2027-01-12",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/drainage-division-sanghar-jobs-2026-9.html"
+  },
   {
     title: "BPSC Jobs 2026 – 102 Posts, Advertisement No. 10/2026, Last Date 12 Jan 2027",
     org: "Balochistan Public Service Commission (BPSC)",
@@ -281,6 +226,15 @@ const JOBS = [
   },
   {title: "PHED Dadu Jobs 2026 – 18 Posts, Last Date 12 Jan 2027", org: "PHED (Development) Division Dadu", posts: 18, service: "Government", location: "Dadu", deadline: "2027-01-12", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-dadu-jobs-2026-18-posts-last-date.html", image: "https://asami.pk/ads/phed-division-dadu-bps-1-4-jobs-2026.jpg"},
   {
+    title: "District Health Office Kashmore Kandhkot Jobs 2026 – 149 Posts, Last Date 13 Jan 2027",
+    org: "District Health Office Kashmore Kandhkot",
+    posts: 149,
+    service: "Government",
+    location: "Kandhkot, Sindh",
+    deadline: "2027-01-13",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-health-office-kashmore.html"
+  },
+  {
     title: "Pakistan Army Female Doctor Captain Jobs 2026 – Last Date 13 Jan 2027",
     org: "Pakistan Army, Army Medical Corps",
     posts: "Multiple posts",
@@ -291,6 +245,7 @@ const JOBS = [
   },
   {title: "PHED Larkana Jobs 2026 – 22 Posts, Last Date 14 Jan 2027", org: "Public Health Engineering Division Larkana", posts: 22, service: "Government", location: "Larkana", deadline: "2027-01-14", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-larkana-jobs-2026-22-posts-last.html", image: "https://res.cloudinary.com/inpkstore/image/upload/v1797481603/jobsir/job_ads/20261217_092211/5.webp"},
   {title: "PHED Matiari Jobs 2026 – 5 Posts, Last Date 14 Jan 2027", org: "PHED Division Matiari", posts: 5, service: "Government", location: "Matiari", deadline: "2027-01-14", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-matiari-jobs-2026-5-posts-last.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-public-health-engineering-division-matiari-new-jobs-2026.jpg"},
+  {title: "Jamrao Division Mirpurkhas Jobs 2026 – 57 Posts for Sanghar, Last Date 14 Jan 2027", org: "Jamrao Division Mirpurkhas", posts: 57, service: "Government", location: "Sanghar, Sindh", deadline: "2027-01-14", url: "https://pakistanjobsalert7.blogspot.com/2026/12/jamrao-division-mirpurkhas-jobs-2026-57.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-jamrao-division-mirpurkhas-new-jobs-2026.jpg"},
   {
     title: "Sumitomo Corporation Karachi Jobs 2026 – Business Executive, Last Date 15 Jan 2027",
     org: "Sumitomo Corporation",
@@ -321,8 +276,18 @@ const JOBS = [
   },
   {title: "Karachi Port Trust KPT Jobs 2026 – 14 Posts, Last Date 16 Jan 2027", org: "Karachi Port Trust", posts: 14, service: "Government", location: "Karachi, Sindh", deadline: "2027-01-16", url: "https://pakistanjobsalert7.blogspot.com/2026/12/karachi-port-trust-kpt-jobs-2026-14.html", image: "https://jobs92.pk/uploads/thumbs/800/ingest_20261227_80a645dc7232.jpg.webp"},
   {title: "PHED Khairpur Jobs 2026 – 22 Posts, Last Date 18 Jan 2027", org: "Public Health Engineering Division-I Khairpur", posts: 22, service: "Government", location: "Khairpur", deadline: "2027-01-18", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-khairpur-jobs-2026-22-posts-last.html", image: "https://careerinpak.com/storage/news/khairpur-ad-upload.webp"},
+  {
+    title: "Deputy Director Fisheries Larkana Jobs 2026 – 11 Posts, Last Date 20 Jan 2027",
+    org: "Deputy Director Fisheries Larkana",
+    posts: 11,
+    service: "Government",
+    location: "Larkana, Sindh",
+    deadline: "2027-01-20",
+    url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-director-fisheries-larkana-jobs.html"
+  },
   {title: "Fisheries Kambar Shahdadkot Jobs 2026 – 6 Posts, Last Date 20 Jan 2027", org: "Deputy Director Fisheries Kambar @ Shahdadkot", posts: 6, service: "Government", location: "Kambar Shahdadkot", deadline: "2027-01-20", url: "https://pakistanjobsalert7.blogspot.com/2026/12/fisheries-kambar-shahdadkot-jobs-2026-6.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-deputy-director-fisheries-kambar-shahdadkot-new-jobs-2026.jpg"},
   {title: "Planning & Development Sindh Jobs 2026 – 23 Research Associate, Last Date 22 Jan 2027", org: "Planning & Development Department Sindh", posts: 23, service: "Government", location: "Karachi", deadline: "2027-01-22", url: "https://pakistanjobsalert7.blogspot.com/2026/12/planning-development-sindh-jobs-2026-23.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/sindh-planning-development-department-jobs-2026-23-research-as-1.jpg?w=1200&ssl=1"},
+  {title: "College of Nursing Sukkur Jobs 2026 – 13 Posts, Walk-in Interview 30 Jan 2027", org: "College of Nursing Sukkur", posts: 13, service: "Government", location: "Sukkur, Sindh", deadline: "2027-01-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-of-nursing-sukkur-jobs-2026-13.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/college-of-nursing-female-sukkur-jobs-2027-driver-aya-naib-qas-1.jpg?w=1200&ssl=1"},
   {
     title: "Pakistan Army Technical Cadet Course 2026 – Registration Last Date 31 Jan 2027",
     org: "Pakistan Army",
