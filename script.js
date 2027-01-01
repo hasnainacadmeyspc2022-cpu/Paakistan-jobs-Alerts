@@ -1,128 +1,9 @@
-// Verified 2026-12-31 (2+ sources each). Expired removed; new jobs with original ad images.
+// Verified 2027-01-01 (2+ sources each). Expired removed; new jobs with original ad images.
 const JOBS = [
   {
     title: "PM Youth Chromebook Scheme 2026 – Sindh Students (Free Chromebook)",
     org: "Prime Minister's Youth Programme / Inter Boards Coordination Commission (IBCC)",
     posts: 14000, service: "Government", location: "Sindh", deadline: "Not announced", url: "https://pakistanjobsalert7.blogspot.com/2026/12/pm-youth-chromebook-scheme-2026-sindh.html"},
-  {
-    title: "PHED Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
-    org: "Public Health Engineering Division Sanghar",
-    posts: 13,
-    service: "Government",
-    location: "Sanghar, Sindh",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-sanghar-jobs-2026-13-posts-last.html"
-  },
-  {
-    title: "Punjab Agriculture Department AARI Jobs 2026 – 25 Posts, Last Date 31 Dec 2026",
-    org: "Government of Punjab, Agriculture Department (Ayub Agricultural Research Institute, Faisalabad)",
-    posts: 25,
-    service: "Government",
-    location: "Faisalabad",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/punjab-agriculture-department-aari-jobs.html"
-  },
-  {
-    title: "Senior Civil Judge Charsadda Jobs 2026 – 3 Process Server Posts, Last Date 31 Dec 2026",
-    org: "Office of the Senior Civil Judge (Admin), Charsadda",
-    posts: 3,
-    service: "ETEA",
-    location: "Charsadda",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/senior-civil-judge-charsadda-jobs-2026.html"
-  },
-  {
-    title: "Suthra Punjab Agency Hafizabad Jobs 2026 – 33 Field Monitoring Officer Posts, Last Date 31 Dec 2026",
-    org: "Suthra Punjab Agency, Hafizabad",
-    posts: 33,
-    service: "Government",
-    location: "Hafizabad, Punjab",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/suthra-punjab-agency-hafizabad-jobs.html"
-  },
-  {
-    title: "P&D Board Punjab Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
-    org: "DG Monitoring & Evaluation, P&D Board Punjab, Lahore",
-    posts: 13,
-    service: "Government",
-    location: "Lahore, Punjab",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/p-board-punjab-jobs-2026-13-posts-last.html"
-  },
-  {
-    title: "Election Commission of Pakistan Jobs 2026 – 16 Posts, Last Date 31 Dec 2026",
-    org: "Election Commission of Pakistan (ECP)",
-    posts: 16,
-    service: "Government",
-    location: "Balochistan / Karachi",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/election-commission-of-pakistan-jobs.html"
-  },
-  {
-    title: "SPSC Jobs 2026 – 39 Assistant Engineer Posts, Advertisement No. 10/2026, Last Date 31 Dec 2026",
-    org: "Sindh Public Service Commission (SPSC)",
-    posts: 39,
-    service: "SPSC",
-    location: "Sindh",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/spsc-jobs-2026-39-assistant-engineer.html"
-  },
-  {
-    title: "Provincial Highways Sanghar Jobs 2026 – 47 Posts, Last Date 31 Dec 2026",
-    org: "Provincial Highways Division Sanghar",
-    posts: 47,
-    service: "Government",
-    location: "Sanghar",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/provincial-highways-sanghar-jobs-2026.html",
-    image: "https://paperpk-jobs.com/wp-content/uploads/2026/12/Provincial-Highways-Division-Sanghar-Jobs-2026-Advertisement.png"
-  },
-  {
-    title: "Highways Division Sanghar Jobs 2026 – 43 Posts, Last Date 31 Dec 2026",
-    org: "Highways Division Sanghar",
-    posts: 43,
-    service: "Government",
-    location: "Sanghar",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/highways-division-sanghar-jobs-2026-43.html",
-    image: "https://res.cloudinary.com/inpkstore/image/upload/v1797444131/jobsir/job_ads/20261216_225006/2.webp"
-  },
-  {
-    title: "Civil Hospital Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026",
-    org: "Civil Hospital Sanghar",
-    posts: 13,
-    service: "Government",
-    location: "Sanghar",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/civil-hospital-sanghar-jobs-2026-13.html",
-    image: "https://paperjobsads.com/wp-content/uploads/2026/12/class-iv-and-staff-jobs-at-civil-hospital-sanghar-20261216-karachi-p10.jpg"
-  },
-  {
-    title: "District Health Officer Sanghar Jobs 2026 – 48 Posts, Last Date 31 Dec 2026",
-    org: "District Health Officer Sanghar",
-    posts: 48,
-    service: "Government",
-    location: "Sanghar",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-health-officer-sanghar-jobs.html",
-    image: "https://jobs92.pk/uploads/thumbs/800/ingest_20261216_992c737d38a7.jpg.webp"
-  },
-  {
-    title: "Agriculture Extension Sanghar Jobs 2026 – 5 Posts, Last Date 31 Dec 2026",
-    org: "Agriculture Extension Sanghar",
-    posts: 5,
-    service: "Government",
-    location: "Sanghar",
-    deadline: "2026-12-31",
-    url: "https://pakistanjobsalert7.blogspot.com/2026/12/agriculture-extension-sanghar-jobs-2026.html",
-    image: "https://paperjobsads.com/wp-content/uploads/2026/12/helper-naib-qasid-beldar-jobs-at-agriculture-extension-sangh-20261217-dawn-p208.jpg"
-  },
-  {title: "Deputy Commissioner Office Sanghar Jobs 2026 – 30 Posts, Last Date 31 Dec 2026", org: "Deputy Commissioner Office Sanghar", posts: 30, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-commissioner-office-sanghar-jobs.html", image: "https://jobs92.pk/uploads/ingest_20261218_0f1715ec271d.png"},
-  {title: "PHED Shaheed Benazirabad Jobs 2026 – 21 Posts, Last Date 31 Dec 2026", org: "Public Health Engineering Division Shaheed Benazirabad", posts: 21, service: "Government", location: "Shaheed Benazirabad", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/phed-shaheed-benazirabad-jobs-2026-21.html", image: "https://jobs92.pk/uploads/ingest_20261217_10b71a764064.jpg"},
-  {title: "District Council Sanghar Jobs 2026 – 13 Posts, Last Date 31 Dec 2026", org: "District Council Sanghar", posts: 13, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/district-council-sanghar-jobs-2026-13.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/district-council-sanghar-jobs-2026-13-posts-fireman-naib-qasid-1.jpg?w=1200&ssl=1"},
-  {title: "Livestock Sanghar Jobs 2026 – 8 Posts, Last Date 31 Dec 2026", org: "Deputy Director Livestock Sanghar", posts: 8, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/livestock-sanghar-jobs-2026-8-posts.html", image: "https://asami.pk/ads/deputy-director-livestock-animal-husbandry-sanghar-bps-1-4-jobs-2026.jpg"},
-  {title: "Chotiari Reservoir Sanghar Jobs 2026 – 10 Posts, Last Date 31 Dec 2026", org: "Chotiari Reservoir (I) Division Sanghar", posts: 10, service: "Government", location: "Sanghar", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/chotiari-reservoir-sanghar-jobs-2026-10.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-chotiari-reservoir-division-sanghar-new-jobs-2026.jpg"},
-  {title: "Poultry Production Sanghar Jobs 2026 – 4 Posts, Last Date 31 Dec 2026", org: "Poultry Production & Research Sanghar", posts: 4, service: "Government", location: "Sanghar, Sindh", deadline: "2026-12-31", url: "https://pakistanjobsalert7.blogspot.com/2026/12/poultry-production-sanghar-jobs-2026-4.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQvse3V8c8nFuEZt3dDvZrIgaCPZS1yQQijU-nY9fi8zsxFMdO2-6ZIB0K6e2E9sQouREzzZ0bFH-ZGKwjU-r-IAo1RFM1qMmWW7LEdF8Da8pmXKPgpdJrTIVb1_ZqHvYe-vHSlFNyjKwhHBqnAIg-h58GjtAlFmST6ndZTk01Jh1dKyMEj9C0m1LpiGw/s1600/ad-original.jpg"},
   {
     title: "Ayub College of Dentistry Jobs 2026 – 39 Posts, Last Date 1 Jan 2027",
     org: "MTI Ayub Teaching Hospital / Ayub College of Dentistry",
@@ -147,6 +28,8 @@ const JOBS = [
   {title: "Municipal Committee Sanghar Jobs 2026 – 77 Sanitary Worker, Last Date 2 Jan 2027", org: "Municipal Committee Sanghar", posts: 77, service: "Government", location: "Sanghar", deadline: "2027-01-02", url: "https://pakistanjobsalert7.blogspot.com/2026/12/municipal-committee-sanghar-jobs-2026.html", image: "https://careerinpak.com/storage/news/sanghar-ad-upload.webp"},
   {title: "College Education Works Hyderabad Jobs 2026 – 4 Posts, Last Date 3 Jan 2027", org: "College Education Works Circle Hyderabad", posts: 4, service: "Government", location: "Hyderabad, Sindh", deadline: "2027-01-03", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-education-works-hyderabad-jobs.html", image: "https://paperjobsads.com/wp-content/uploads/2026/12/driver-chowkidar-naib-qasid-jobs-at-cewc-hyderabad-20261219-karachi-p2.jpg"},
   {title: "Town Committee Shahpur Chakar Jobs 2026 – 51 Posts, Last Date 4 Jan 2027", org: "Town Committee Shahpur Chakar, District Sanghar", posts: 51, service: "Government", location: "Shahpur Chakar, Sanghar", deadline: "2027-01-04", url: "https://pakistanjobsalert7.blogspot.com/2026/12/town-committee-shahpur-chakar-jobs-2026.html", image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKkSXvpKUNhXsuS2bRHBUQ4nVNjF397LWdIvxyTZoMvbayGEhBdDQo3ORFrw6ne-IuGyNMfvejbRkEuDjuV9kB4cd82rdXGoKl6ungZdtD_KkD1MNdCNUxvZ5gozc0dw2zEvnfSK1Bd1KrKTq7K_FmjBhXJefEpwEoOGjeaVUfTzJ5TSGzOeCdxLnIrlk/s1600/poster1-1pm-shahpur-chakar-51.jpg"},
+  {title: "College Education Works Hyderabad Jobs 2027 – 10 Posts, Last Date 4 Jan 2027", org: "College Education Works Hyderabad", posts: 10, service: "Government", location: "Hyderabad, Sindh", deadline: "2027-01-04", url: "https://pakistanjobsalert7.blogspot.com/2027/01/college-education-works-hyderabad-jobs.html", image: "https://jobs92.pk/uploads/ingest_20261220_40a12dac32e8.png"},
+  {title: "College Education Works Larkana Jobs 2027 – 6 Posts, Last Date 4 Jan 2027", org: "College Education Works Larkana", posts: 6, service: "Government", location: "Larkana, Sindh", deadline: "2027-01-04", url: "https://pakistanjobsalert7.blogspot.com/2027/01/college-education-works-larkana-jobs.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/college-education-works-division-larkana-jobs-2026-driver-naib-1.jpg?ssl=1"},
   {
     title: "District and Sessions Judge Kohistan Lower Jobs 2026 – 3 Posts, Last Date 5 Jan 2027",
     org: "District & Sessions Judge Kohistan Lower, Pattan",
@@ -286,6 +169,7 @@ const JOBS = [
     url: "https://pakistanjobsalert7.blogspot.com/2026/12/deputy-director-fisheries-larkana-jobs.html"
   },
   {title: "Fisheries Kambar Shahdadkot Jobs 2026 – 6 Posts, Last Date 20 Jan 2027", org: "Deputy Director Fisheries Kambar @ Shahdadkot", posts: 6, service: "Government", location: "Kambar Shahdadkot", deadline: "2027-01-20", url: "https://pakistanjobsalert7.blogspot.com/2026/12/fisheries-kambar-shahdadkot-jobs-2026-6.html", image: "https://jobshut.pk/wp-content/uploads/2026/12/advertisement-deputy-director-fisheries-kambar-shahdadkot-new-jobs-2026.jpg"},
+  {title: "PHED Kashmore Jobs 2027 – 35 Posts BPS-01 to BPS-04, Last Date 20 Jan 2027", org: "PHED Kashmore", posts: 35, service: "Government", location: "Kashmore Kandhkot, Sindh", deadline: "2027-01-20", url: "https://pakistanjobsalert7.blogspot.com/2027/01/phed-kashmore-jobs-2027-35-posts-bps-01.html", image: "https://careerinpak.com/storage/news/phed-kashmore-ad-final.webp"},
   {title: "Planning & Development Sindh Jobs 2026 – 23 Research Associate, Last Date 22 Jan 2027", org: "Planning & Development Department Sindh", posts: 23, service: "Government", location: "Karachi", deadline: "2027-01-22", url: "https://pakistanjobsalert7.blogspot.com/2026/12/planning-development-sindh-jobs-2026-23.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/sindh-planning-development-department-jobs-2026-23-research-as-1.jpg?w=1200&ssl=1"},
   {title: "College of Nursing Sukkur Jobs 2026 – 13 Posts, Walk-in Interview 30 Jan 2027", org: "College of Nursing Sukkur", posts: 13, service: "Government", location: "Sukkur, Sindh", deadline: "2027-01-30", url: "https://pakistanjobsalert7.blogspot.com/2026/12/college-of-nursing-sukkur-jobs-2026-13.html", image: "https://i0.wp.com/educationinkarachi.net/wp-content/uploads/eik-ads/2026-10/college-of-nursing-female-sukkur-jobs-2027-driver-aya-naib-qas-1.jpg?w=1200&ssl=1"},
   {
