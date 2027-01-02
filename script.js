@@ -225,15 +225,6 @@ const JOBS = [
     "image": "https://pakjobs24.com/wp-content/uploads/2026/12/eme-karachi-jobs-2026-official-advertisement-scaled.jpg"
   },
   {
-    "title": "Sindh PHED Jobs 2026 – 17 Research Assistant Posts, Last Date 11 Jan 2027",
-    "org": "Public Health Engineering & Rural Development Department, Sindh",
-    "posts": 17,
-    "service": "STS",
-    "location": "Sindh",
-    "deadline": "2027-01-11",
-    "url": "https://pakistanjobsalert7.blogspot.com/2026/12/sindh-phed-jobs-2026-17-research.html"
-  },
-  {
     "title": "PHED Ghotki Jobs 2026 – 26 Posts, Last Date 11 Jan 2027",
     "org": "Public Health Engineering Division Ghotki",
     "posts": 26,
